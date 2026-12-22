@@ -1,0 +1,29 @@
+"dataset","method","cci","sackin","symmetry_nodes"
+"birds","Concatenation (Ref)",0.22449,1459,66
+"birds","TREE-QMC",0.207174,1383,65
+"birds","weighted TREE-QMC",0.198103,1341,67
+"birds","ASTRAL-IV",0.191713,1326,66
+"birds","weighted ASTRAL-IV",0.179138,1269,66
+"birds","CASTER-site",0.213358,1421,66
+"birds","CASTER-pair",0.208204,1400,66
+"plants","Concatenation (Ref)",0.248196,1586,67
+"plants","TREE-QMC",0.245516,1569,68
+"plants","weighted TREE-QMC",0.241806,1551,68
+"plants","ASTRAL-IV",0.245723,1564,68
+"plants","weighted ASTRAL-IV",0.251701,1593,68
+"plants","CASTER-site",0.247784,1590,66
+"plants","CASTER-pair",0.215626,1438,65
+"frogs","Concatenation (Ref)",0.210884,1453,65
+"frogs","TREE-QMC",0.215626,1468,65
+"frogs","weighted TREE-QMC",0.216038,1470,65
+"frogs","ASTRAL-IV",0.213358,1461,63
+"frogs","weighted ASTRAL-IV",0.223047,1504,65
+"frogs","CASTER-site",0.177695,1296,67
+"frogs","CASTER-pair",0.162647,1241,65
+"fish","Concatenation (Ref)",0.186147,1335,68
+"fish","TREE-QMC",0.152958,1188,68
+"fish","weighted TREE-QMC",0.162235,1227,69
+"fish","ASTRAL-IV",0.143063,1142,68
+"fish","weighted ASTRAL-IV",0.139147,1127,68
+"fish","CASTER-site",0.159349,1223,67
+"fish","CASTER-pair",0.17852,1312,68

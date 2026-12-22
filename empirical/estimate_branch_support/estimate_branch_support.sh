@@ -1,0 +1,14 @@
+#!/bin/bash
+set -e
+
+sbatch estimate_branch_support_bird_astraliv.sbatch
+sbatch estimate_branch_support_bird_caster_pair.sbatch
+sbatch estimate_branch_support_bird_caster_site.sbatch
+sbatch estimate_branch_support_bird_reference.sbatch
+sbatch estimate_branch_support_bird_treeqmc.sbatch
+sbatch estimate_branch_support_bird_wastral.sbatch
+sbatch estimate_branch_support_bird_wtreeqmc.sbatch
+sbatch estimate_branch_support_fish.sbatch
+sbatch estimate_branch_support_frogs.sbatch
+sbatch estimate_branch_support_plants.sbatch
+

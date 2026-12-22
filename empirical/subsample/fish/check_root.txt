@@ -1,0 +1,3 @@
+The authors said they placed the root at cypriniform taxon, which is the only taxon in the Cyprinidae family. This corresponds to cyprinus_carpio in the 75-RAxML.tre file so the root is placed correctly.
+
+I confirmed the taxon cyprinus_carpio is the root of the subsampled file fish_100taxa.tre.

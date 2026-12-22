@@ -1,0 +1,2286 @@
+#nexus
+begin sets;
+  charset locus00001 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-0.fasta: *;
+  charset locus00002 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-100.fasta: *;
+  charset locus00003 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1013.fasta: *;
+  charset locus00004 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1015.fasta: *;
+  charset locus00005 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1016.fasta: *;
+  charset locus00006 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1017.fasta: *;
+  charset locus00007 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-101.fasta: *;
+  charset locus00008 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1020.fasta: *;
+  charset locus00009 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1022.fasta: *;
+  charset locus00010 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1024.fasta: *;
+  charset locus00011 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1027.fasta: *;
+  charset locus00012 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1029.fasta: *;
+  charset locus00013 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-102.fasta: *;
+  charset locus00014 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1030.fasta: *;
+  charset locus00015 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1031.fasta: *;
+  charset locus00016 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1035.fasta: *;
+  charset locus00017 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1036.fasta: *;
+  charset locus00018 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1038.fasta: *;
+  charset locus00019 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1039.fasta: *;
+  charset locus00020 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1041.fasta: *;
+  charset locus00021 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1043.fasta: *;
+  charset locus00022 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1044.fasta: *;
+  charset locus00023 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1048.fasta: *;
+  charset locus00024 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-104.fasta: *;
+  charset locus00025 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1053.fasta: *;
+  charset locus00026 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1054.fasta: *;
+  charset locus00027 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1058.fasta: *;
+  charset locus00028 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1061.fasta: *;
+  charset locus00029 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1063.fasta: *;
+  charset locus00030 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1064.fasta: *;
+  charset locus00031 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1070.fasta: *;
+  charset locus00032 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1081.fasta: *;
+  charset locus00033 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1086.fasta: *;
+  charset locus00034 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1090.fasta: *;
+  charset locus00035 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1093.fasta: *;
+  charset locus00036 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1096.fasta: *;
+  charset locus00037 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-10.fasta: *;
+  charset locus00038 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1101.fasta: *;
+  charset locus00039 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1102.fasta: *;
+  charset locus00040 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1106.fasta: *;
+  charset locus00041 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1107.fasta: *;
+  charset locus00042 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1109.fasta: *;
+  charset locus00043 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-110.fasta: *;
+  charset locus00044 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1112.fasta: *;
+  charset locus00045 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1114.fasta: *;
+  charset locus00046 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1115.fasta: *;
+  charset locus00047 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1116.fasta: *;
+  charset locus00048 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1118.fasta: *;
+  charset locus00049 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1119.fasta: *;
+  charset locus00050 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1123.fasta: *;
+  charset locus00051 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1127.fasta: *;
+  charset locus00052 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1128.fasta: *;
+  charset locus00053 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1129.fasta: *;
+  charset locus00054 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1131.fasta: *;
+  charset locus00055 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1137.fasta: *;
+  charset locus00056 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1143.fasta: *;
+  charset locus00057 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1146.fasta: *;
+  charset locus00058 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1148.fasta: *;
+  charset locus00059 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-114.fasta: *;
+  charset locus00060 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1154.fasta: *;
+  charset locus00061 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1156.fasta: *;
+  charset locus00062 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1157.fasta: *;
+  charset locus00063 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1158.fasta: *;
+  charset locus00064 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1159.fasta: *;
+  charset locus00065 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1169.fasta: *;
+  charset locus00066 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-116.fasta: *;
+  charset locus00067 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1173.fasta: *;
+  charset locus00068 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1176.fasta: *;
+  charset locus00069 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1177.fasta: *;
+  charset locus00070 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-117.fasta: *;
+  charset locus00071 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1180.fasta: *;
+  charset locus00072 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1181.fasta: *;
+  charset locus00073 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1182.fasta: *;
+  charset locus00074 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1185.fasta: *;
+  charset locus00075 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1195.fasta: *;
+  charset locus00076 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1196.fasta: *;
+  charset locus00077 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1197.fasta: *;
+  charset locus00078 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1201.fasta: *;
+  charset locus00079 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1202.fasta: *;
+  charset locus00080 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1207.fasta: *;
+  charset locus00081 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1209.fasta: *;
+  charset locus00082 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1211.fasta: *;
+  charset locus00083 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1217.fasta: *;
+  charset locus00084 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1218.fasta: *;
+  charset locus00085 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1219.fasta: *;
+  charset locus00086 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1223.fasta: *;
+  charset locus00087 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1227.fasta: *;
+  charset locus00088 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1231.fasta: *;
+  charset locus00089 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1232.fasta: *;
+  charset locus00090 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1233.fasta: *;
+  charset locus00091 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1234.fasta: *;
+  charset locus00092 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1235.fasta: *;
+  charset locus00093 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1236.fasta: *;
+  charset locus00094 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1242.fasta: *;
+  charset locus00095 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1243.fasta: *;
+  charset locus00096 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1251.fasta: *;
+  charset locus00097 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1256.fasta: *;
+  charset locus00098 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1258.fasta: *;
+  charset locus00099 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1259.fasta: *;
+  charset locus00100 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-125.fasta: *;
+  charset locus00101 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1263.fasta: *;
+  charset locus00102 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1265.fasta: *;
+  charset locus00103 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1266.fasta: *;
+  charset locus00104 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1270.fasta: *;
+  charset locus00105 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1279.fasta: *;
+  charset locus00106 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1289.fasta: *;
+  charset locus00107 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-128.fasta: *;
+  charset locus00108 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1290.fasta: *;
+  charset locus00109 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1294.fasta: *;
+  charset locus00110 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1296.fasta: *;
+  charset locus00111 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-129.fasta: *;
+  charset locus00112 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1301.fasta: *;
+  charset locus00113 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1303.fasta: *;
+  charset locus00114 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1304.fasta: *;
+  charset locus00115 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1305.fasta: *;
+  charset locus00116 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1307.fasta: *;
+  charset locus00117 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1309.fasta: *;
+  charset locus00118 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1310.fasta: *;
+  charset locus00119 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1312.fasta: *;
+  charset locus00120 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1314.fasta: *;
+  charset locus00121 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1316.fasta: *;
+  charset locus00122 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1317.fasta: *;
+  charset locus00123 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1324.fasta: *;
+  charset locus00124 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1329.fasta: *;
+  charset locus00125 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-132.fasta: *;
+  charset locus00126 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1330.fasta: *;
+  charset locus00127 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1331.fasta: *;
+  charset locus00128 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1332.fasta: *;
+  charset locus00129 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1333.fasta: *;
+  charset locus00130 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1336.fasta: *;
+  charset locus00131 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-133.fasta: *;
+  charset locus00132 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1341.fasta: *;
+  charset locus00133 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1344.fasta: *;
+  charset locus00134 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1349.fasta: *;
+  charset locus00135 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-134.fasta: *;
+  charset locus00136 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1355.fasta: *;
+  charset locus00137 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1358.fasta: *;
+  charset locus00138 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-135.fasta: *;
+  charset locus00139 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1364.fasta: *;
+  charset locus00140 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1369.fasta: *;
+  charset locus00141 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1371.fasta: *;
+  charset locus00142 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1374.fasta: *;
+  charset locus00143 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1377.fasta: *;
+  charset locus00144 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1378.fasta: *;
+  charset locus00145 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1379.fasta: *;
+  charset locus00146 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1382.fasta: *;
+  charset locus00147 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1383.fasta: *;
+  charset locus00148 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1384.fasta: *;
+  charset locus00149 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1385.fasta: *;
+  charset locus00150 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1386.fasta: *;
+  charset locus00151 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1389.fasta: *;
+  charset locus00152 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-138.fasta: *;
+  charset locus00153 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1390.fasta: *;
+  charset locus00154 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1391.fasta: *;
+  charset locus00155 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1399.fasta: *;
+  charset locus00156 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1404.fasta: *;
+  charset locus00157 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1405.fasta: *;
+  charset locus00158 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1406.fasta: *;
+  charset locus00159 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-140.fasta: *;
+  charset locus00160 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1410.fasta: *;
+  charset locus00161 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1413.fasta: *;
+  charset locus00162 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1421.fasta: *;
+  charset locus00163 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1422.fasta: *;
+  charset locus00164 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1424.fasta: *;
+  charset locus00165 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1427.fasta: *;
+  charset locus00166 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1429.fasta: *;
+  charset locus00167 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1430.fasta: *;
+  charset locus00168 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1433.fasta: *;
+  charset locus00169 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1443.fasta: *;
+  charset locus00170 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1444.fasta: *;
+  charset locus00171 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1454.fasta: *;
+  charset locus00172 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1456.fasta: *;
+  charset locus00173 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1458.fasta: *;
+  charset locus00174 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1463.fasta: *;
+  charset locus00175 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1466.fasta: *;
+  charset locus00176 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1468.fasta: *;
+  charset locus00177 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1473.fasta: *;
+  charset locus00178 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1476.fasta: *;
+  charset locus00179 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1478.fasta: *;
+  charset locus00180 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1480.fasta: *;
+  charset locus00181 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1481.fasta: *;
+  charset locus00182 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1483.fasta: *;
+  charset locus00183 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1489.fasta: *;
+  charset locus00184 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-148.fasta: *;
+  charset locus00185 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1490.fasta: *;
+  charset locus00186 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1493.fasta: *;
+  charset locus00187 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1494.fasta: *;
+  charset locus00188 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1495.fasta: *;
+  charset locus00189 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1496.fasta: *;
+  charset locus00190 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-14.fasta: *;
+  charset locus00191 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1500.fasta: *;
+  charset locus00192 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1502.fasta: *;
+  charset locus00193 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1504.fasta: *;
+  charset locus00194 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1514.fasta: *;
+  charset locus00195 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1515.fasta: *;
+  charset locus00196 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1517.fasta: *;
+  charset locus00197 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1519.fasta: *;
+  charset locus00198 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-151.fasta: *;
+  charset locus00199 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1521.fasta: *;
+  charset locus00200 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-152.fasta: *;
+  charset locus00201 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1535.fasta: *;
+  charset locus00202 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-153.fasta: *;
+  charset locus00203 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1540.fasta: *;
+  charset locus00204 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1541.fasta: *;
+  charset locus00205 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1545.fasta: *;
+  charset locus00206 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1546.fasta: *;
+  charset locus00207 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1549.fasta: *;
+  charset locus00208 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-154.fasta: *;
+  charset locus00209 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1550.fasta: *;
+  charset locus00210 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1551.fasta: *;
+  charset locus00211 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1552.fasta: *;
+  charset locus00212 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1554.fasta: *;
+  charset locus00213 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-156.fasta: *;
+  charset locus00214 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1572.fasta: *;
+  charset locus00215 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1580.fasta: *;
+  charset locus00216 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1581.fasta: *;
+  charset locus00217 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1585.fasta: *;
+  charset locus00218 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1586.fasta: *;
+  charset locus00219 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1590.fasta: *;
+  charset locus00220 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1594.fasta: *;
+  charset locus00221 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1595.fasta: *;
+  charset locus00222 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1602.fasta: *;
+  charset locus00223 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1605.fasta: *;
+  charset locus00224 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1609.fasta: *;
+  charset locus00225 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1611.fasta: *;
+  charset locus00226 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1612.fasta: *;
+  charset locus00227 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1613.fasta: *;
+  charset locus00228 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1614.fasta: *;
+  charset locus00229 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1618.fasta: *;
+  charset locus00230 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1623.fasta: *;
+  charset locus00231 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1624.fasta: *;
+  charset locus00232 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1628.fasta: *;
+  charset locus00233 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1630.fasta: *;
+  charset locus00234 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1632.fasta: *;
+  charset locus00235 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1633.fasta: *;
+  charset locus00236 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1634.fasta: *;
+  charset locus00237 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1636.fasta: *;
+  charset locus00238 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1638.fasta: *;
+  charset locus00239 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1639.fasta: *;
+  charset locus00240 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-163.fasta: *;
+  charset locus00241 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1640.fasta: *;
+  charset locus00242 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1645.fasta: *;
+  charset locus00243 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1655.fasta: *;
+  charset locus00244 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1660.fasta: *;
+  charset locus00245 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1664.fasta: *;
+  charset locus00246 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1667.fasta: *;
+  charset locus00247 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1671.fasta: *;
+  charset locus00248 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1672.fasta: *;
+  charset locus00249 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1674.fasta: *;
+  charset locus00250 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1676.fasta: *;
+  charset locus00251 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1677.fasta: *;
+  charset locus00252 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1684.fasta: *;
+  charset locus00253 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1686.fasta: *;
+  charset locus00254 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1694.fasta: *;
+  charset locus00255 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1702.fasta: *;
+  charset locus00256 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1711.fasta: *;
+  charset locus00257 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1712.fasta: *;
+  charset locus00258 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1717.fasta: *;
+  charset locus00259 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-172.fasta: *;
+  charset locus00260 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1731.fasta: *;
+  charset locus00261 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1732.fasta: *;
+  charset locus00262 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1735.fasta: *;
+  charset locus00263 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1759.fasta: *;
+  charset locus00264 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-175.fasta: *;
+  charset locus00265 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1760.fasta: *;
+  charset locus00266 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1761.fasta: *;
+  charset locus00267 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1763.fasta: *;
+  charset locus00268 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1764.fasta: *;
+  charset locus00269 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1767.fasta: *;
+  charset locus00270 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1768.fasta: *;
+  charset locus00271 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-176.fasta: *;
+  charset locus00272 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1771.fasta: *;
+  charset locus00273 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1775.fasta: *;
+  charset locus00274 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1778.fasta: *;
+  charset locus00275 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1785.fasta: *;
+  charset locus00276 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1792.fasta: *;
+  charset locus00277 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1793.fasta: *;
+  charset locus00278 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1795.fasta: *;
+  charset locus00279 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1802.fasta: *;
+  charset locus00280 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1804.fasta: *;
+  charset locus00281 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-180.fasta: *;
+  charset locus00282 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1817.fasta: *;
+  charset locus00283 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1822.fasta: *;
+  charset locus00284 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1831.fasta: *;
+  charset locus00285 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1834.fasta: *;
+  charset locus00286 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1835.fasta: *;
+  charset locus00287 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1839.fasta: *;
+  charset locus00288 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-183.fasta: *;
+  charset locus00289 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1840.fasta: *;
+  charset locus00290 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1843.fasta: *;
+  charset locus00291 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1846.fasta: *;
+  charset locus00292 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1851.fasta: *;
+  charset locus00293 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1854.fasta: *;
+  charset locus00294 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1861.fasta: *;
+  charset locus00295 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1864.fasta: *;
+  charset locus00296 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1865.fasta: *;
+  charset locus00297 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1882.fasta: *;
+  charset locus00298 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1884.fasta: *;
+  charset locus00299 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1891.fasta: *;
+  charset locus00300 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1892.fasta: *;
+  charset locus00301 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1893.fasta: *;
+  charset locus00302 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1894.fasta: *;
+  charset locus00303 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1897.fasta: *;
+  charset locus00304 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1900.fasta: *;
+  charset locus00305 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1911.fasta: *;
+  charset locus00306 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1913.fasta: *;
+  charset locus00307 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1915.fasta: *;
+  charset locus00308 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1917.fasta: *;
+  charset locus00309 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1918.fasta: *;
+  charset locus00310 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-191.fasta: *;
+  charset locus00311 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1923.fasta: *;
+  charset locus00312 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1924.fasta: *;
+  charset locus00313 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1928.fasta: *;
+  charset locus00314 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1938.fasta: *;
+  charset locus00315 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1939.fasta: *;
+  charset locus00316 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1944.fasta: *;
+  charset locus00317 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1945.fasta: *;
+  charset locus00318 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1947.fasta: *;
+  charset locus00319 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1949.fasta: *;
+  charset locus00320 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1959.fasta: *;
+  charset locus00321 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-195.fasta: *;
+  charset locus00322 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1967.fasta: *;
+  charset locus00323 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1969.fasta: *;
+  charset locus00324 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-196.fasta: *;
+  charset locus00325 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1972.fasta: *;
+  charset locus00326 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1973.fasta: *;
+  charset locus00327 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1974.fasta: *;
+  charset locus00328 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1979.fasta: *;
+  charset locus00329 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-197.fasta: *;
+  charset locus00330 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1980.fasta: *;
+  charset locus00331 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1981.fasta: *;
+  charset locus00332 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1982.fasta: *;
+  charset locus00333 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1983.fasta: *;
+  charset locus00334 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1989.fasta: *;
+  charset locus00335 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1992.fasta: *;
+  charset locus00336 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1995.fasta: *;
+  charset locus00337 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-1998.fasta: *;
+  charset locus00338 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-19.fasta: *;
+  charset locus00339 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2000.fasta: *;
+  charset locus00340 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2006.fasta: *;
+  charset locus00341 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2008.fasta: *;
+  charset locus00342 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2010.fasta: *;
+  charset locus00343 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2012.fasta: *;
+  charset locus00344 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2014.fasta: *;
+  charset locus00345 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2016.fasta: *;
+  charset locus00346 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2017.fasta: *;
+  charset locus00347 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2018.fasta: *;
+  charset locus00348 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2019.fasta: *;
+  charset locus00349 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2020.fasta: *;
+  charset locus00350 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2022.fasta: *;
+  charset locus00351 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2023.fasta: *;
+  charset locus00352 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2026.fasta: *;
+  charset locus00353 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2030.fasta: *;
+  charset locus00354 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2031.fasta: *;
+  charset locus00355 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2032.fasta: *;
+  charset locus00356 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2033.fasta: *;
+  charset locus00357 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2034.fasta: *;
+  charset locus00358 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2035.fasta: *;
+  charset locus00359 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2038.fasta: *;
+  charset locus00360 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2039.fasta: *;
+  charset locus00361 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2041.fasta: *;
+  charset locus00362 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2042.fasta: *;
+  charset locus00363 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2045.fasta: *;
+  charset locus00364 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-204.fasta: *;
+  charset locus00365 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2051.fasta: *;
+  charset locus00366 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2052.fasta: *;
+  charset locus00367 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2053.fasta: *;
+  charset locus00368 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2055.fasta: *;
+  charset locus00369 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2057.fasta: *;
+  charset locus00370 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2069.fasta: *;
+  charset locus00371 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2079.fasta: *;
+  charset locus00372 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2080.fasta: *;
+  charset locus00373 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2082.fasta: *;
+  charset locus00374 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2088.fasta: *;
+  charset locus00375 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2090.fasta: *;
+  charset locus00376 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2093.fasta: *;
+  charset locus00377 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2094.fasta: *;
+  charset locus00378 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2097.fasta: *;
+  charset locus00379 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2098.fasta: *;
+  charset locus00380 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2099.fasta: *;
+  charset locus00381 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-20.fasta: *;
+  charset locus00382 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2102.fasta: *;
+  charset locus00383 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2107.fasta: *;
+  charset locus00384 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2109.fasta: *;
+  charset locus00385 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2115.fasta: *;
+  charset locus00386 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2116.fasta: *;
+  charset locus00387 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-211.fasta: *;
+  charset locus00388 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2125.fasta: *;
+  charset locus00389 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2129.fasta: *;
+  charset locus00390 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-212.fasta: *;
+  charset locus00391 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2140.fasta: *;
+  charset locus00392 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2145.fasta: *;
+  charset locus00393 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2147.fasta: *;
+  charset locus00394 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2148.fasta: *;
+  charset locus00395 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-214.fasta: *;
+  charset locus00396 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2156.fasta: *;
+  charset locus00397 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-215.fasta: *;
+  charset locus00398 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2164.fasta: *;
+  charset locus00399 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2168.fasta: *;
+  charset locus00400 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2174.fasta: *;
+  charset locus00401 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2175.fasta: *;
+  charset locus00402 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-217.fasta: *;
+  charset locus00403 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2181.fasta: *;
+  charset locus00404 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2186.fasta: *;
+  charset locus00405 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2187.fasta: *;
+  charset locus00406 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2188.fasta: *;
+  charset locus00407 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2189.fasta: *;
+  charset locus00408 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-218.fasta: *;
+  charset locus00409 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2193.fasta: *;
+  charset locus00410 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2194.fasta: *;
+  charset locus00411 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2197.fasta: *;
+  charset locus00412 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2199.fasta: *;
+  charset locus00413 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2200.fasta: *;
+  charset locus00414 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2201.fasta: *;
+  charset locus00415 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2203.fasta: *;
+  charset locus00416 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2205.fasta: *;
+  charset locus00417 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2211.fasta: *;
+  charset locus00418 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2216.fasta: *;
+  charset locus00419 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2220.fasta: *;
+  charset locus00420 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2227.fasta: *;
+  charset locus00421 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2228.fasta: *;
+  charset locus00422 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2229.fasta: *;
+  charset locus00423 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2232.fasta: *;
+  charset locus00424 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2233.fasta: *;
+  charset locus00425 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2235.fasta: *;
+  charset locus00426 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2238.fasta: *;
+  charset locus00427 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-223.fasta: *;
+  charset locus00428 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2241.fasta: *;
+  charset locus00429 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2243.fasta: *;
+  charset locus00430 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2248.fasta: *;
+  charset locus00431 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2252.fasta: *;
+  charset locus00432 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2253.fasta: *;
+  charset locus00433 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-225.fasta: *;
+  charset locus00434 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-226.fasta: *;
+  charset locus00435 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2272.fasta: *;
+  charset locus00436 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2283.fasta: *;
+  charset locus00437 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2288.fasta: *;
+  charset locus00438 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-228.fasta: *;
+  charset locus00439 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2291.fasta: *;
+  charset locus00440 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2294.fasta: *;
+  charset locus00441 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2295.fasta: *;
+  charset locus00442 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2300.fasta: *;
+  charset locus00443 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2301.fasta: *;
+  charset locus00444 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2302.fasta: *;
+  charset locus00445 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2303.fasta: *;
+  charset locus00446 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2305.fasta: *;
+  charset locus00447 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2306.fasta: *;
+  charset locus00448 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2308.fasta: *;
+  charset locus00449 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2309.fasta: *;
+  charset locus00450 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2313.fasta: *;
+  charset locus00451 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2315.fasta: *;
+  charset locus00452 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2316.fasta: *;
+  charset locus00453 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2317.fasta: *;
+  charset locus00454 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2318.fasta: *;
+  charset locus00455 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2320.fasta: *;
+  charset locus00456 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2322.fasta: *;
+  charset locus00457 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2323.fasta: *;
+  charset locus00458 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2324.fasta: *;
+  charset locus00459 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2330.fasta: *;
+  charset locus00460 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2340.fasta: *;
+  charset locus00461 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2341.fasta: *;
+  charset locus00462 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2342.fasta: *;
+  charset locus00463 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2344.fasta: *;
+  charset locus00464 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2347.fasta: *;
+  charset locus00465 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2348.fasta: *;
+  charset locus00466 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2349.fasta: *;
+  charset locus00467 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2350.fasta: *;
+  charset locus00468 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2352.fasta: *;
+  charset locus00469 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-235.fasta: *;
+  charset locus00470 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2362.fasta: *;
+  charset locus00471 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2363.fasta: *;
+  charset locus00472 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2364.fasta: *;
+  charset locus00473 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2365.fasta: *;
+  charset locus00474 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2367.fasta: *;
+  charset locus00475 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2370.fasta: *;
+  charset locus00476 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2373.fasta: *;
+  charset locus00477 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2374.fasta: *;
+  charset locus00478 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2375.fasta: *;
+  charset locus00479 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2376.fasta: *;
+  charset locus00480 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2377.fasta: *;
+  charset locus00481 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2382.fasta: *;
+  charset locus00482 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2383.fasta: *;
+  charset locus00483 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2386.fasta: *;
+  charset locus00484 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2393.fasta: *;
+  charset locus00485 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-239.fasta: *;
+  charset locus00486 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2400.fasta: *;
+  charset locus00487 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2401.fasta: *;
+  charset locus00488 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2402.fasta: *;
+  charset locus00489 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2405.fasta: *;
+  charset locus00490 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2406.fasta: *;
+  charset locus00491 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2408.fasta: *;
+  charset locus00492 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-240.fasta: *;
+  charset locus00493 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2418.fasta: *;
+  charset locus00494 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2423.fasta: *;
+  charset locus00495 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2428.fasta: *;
+  charset locus00496 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2435.fasta: *;
+  charset locus00497 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2437.fasta: *;
+  charset locus00498 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2438.fasta: *;
+  charset locus00499 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2439.fasta: *;
+  charset locus00500 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2442.fasta: *;
+  charset locus00501 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2448.fasta: *;
+  charset locus00502 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2451.fasta: *;
+  charset locus00503 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2453.fasta: *;
+  charset locus00504 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-246.fasta: *;
+  charset locus00505 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2472.fasta: *;
+  charset locus00506 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2480.fasta: *;
+  charset locus00507 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2481.fasta: *;
+  charset locus00508 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2484.fasta: *;
+  charset locus00509 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2485.fasta: *;
+  charset locus00510 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2490.fasta: *;
+  charset locus00511 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2491.fasta: *;
+  charset locus00512 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2492.fasta: *;
+  charset locus00513 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2496.fasta: *;
+  charset locus00514 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2498.fasta: *;
+  charset locus00515 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2499.fasta: *;
+  charset locus00516 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-249.fasta: *;
+  charset locus00517 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2500.fasta: *;
+  charset locus00518 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2503.fasta: *;
+  charset locus00519 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2504.fasta: *;
+  charset locus00520 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2505.fasta: *;
+  charset locus00521 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2506.fasta: *;
+  charset locus00522 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2507.fasta: *;
+  charset locus00523 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2508.fasta: *;
+  charset locus00524 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-250.fasta: *;
+  charset locus00525 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2513.fasta: *;
+  charset locus00526 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2515.fasta: *;
+  charset locus00527 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-251.fasta: *;
+  charset locus00528 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2520.fasta: *;
+  charset locus00529 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2521.fasta: *;
+  charset locus00530 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2542.fasta: *;
+  charset locus00531 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2549.fasta: *;
+  charset locus00532 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-254.fasta: *;
+  charset locus00533 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2552.fasta: *;
+  charset locus00534 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2554.fasta: *;
+  charset locus00535 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2555.fasta: *;
+  charset locus00536 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2558.fasta: *;
+  charset locus00537 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2559.fasta: *;
+  charset locus00538 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2565.fasta: *;
+  charset locus00539 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2567.fasta: *;
+  charset locus00540 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2575.fasta: *;
+  charset locus00541 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2579.fasta: *;
+  charset locus00542 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2582.fasta: *;
+  charset locus00543 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2583.fasta: *;
+  charset locus00544 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2586.fasta: *;
+  charset locus00545 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2599.fasta: *;
+  charset locus00546 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-25.fasta: *;
+  charset locus00547 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2602.fasta: *;
+  charset locus00548 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2617.fasta: *;
+  charset locus00549 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2618.fasta: *;
+  charset locus00550 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-261.fasta: *;
+  charset locus00551 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2624.fasta: *;
+  charset locus00552 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2628.fasta: *;
+  charset locus00553 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2629.fasta: *;
+  charset locus00554 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2632.fasta: *;
+  charset locus00555 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2636.fasta: *;
+  charset locus00556 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2638.fasta: *;
+  charset locus00557 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2650.fasta: *;
+  charset locus00558 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2657.fasta: *;
+  charset locus00559 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2660.fasta: *;
+  charset locus00560 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2661.fasta: *;
+  charset locus00561 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2666.fasta: *;
+  charset locus00562 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2670.fasta: *;
+  charset locus00563 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2672.fasta: *;
+  charset locus00564 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2673.fasta: *;
+  charset locus00565 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2690.fasta: *;
+  charset locus00566 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2691.fasta: *;
+  charset locus00567 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2692.fasta: *;
+  charset locus00568 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2695.fasta: *;
+  charset locus00569 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2696.fasta: *;
+  charset locus00570 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2700.fasta: *;
+  charset locus00571 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2702.fasta: *;
+  charset locus00572 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2705.fasta: *;
+  charset locus00573 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2709.fasta: *;
+  charset locus00574 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-270.fasta: *;
+  charset locus00575 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2713.fasta: *;
+  charset locus00576 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2714.fasta: *;
+  charset locus00577 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2721.fasta: *;
+  charset locus00578 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2731.fasta: *;
+  charset locus00579 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2735.fasta: *;
+  charset locus00580 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2738.fasta: *;
+  charset locus00581 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-273.fasta: *;
+  charset locus00582 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2743.fasta: *;
+  charset locus00583 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2745.fasta: *;
+  charset locus00584 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2746.fasta: *;
+  charset locus00585 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2748.fasta: *;
+  charset locus00586 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2750.fasta: *;
+  charset locus00587 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2753.fasta: *;
+  charset locus00588 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2755.fasta: *;
+  charset locus00589 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2756.fasta: *;
+  charset locus00590 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2757.fasta: *;
+  charset locus00591 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2758.fasta: *;
+  charset locus00592 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2764.fasta: *;
+  charset locus00593 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2769.fasta: *;
+  charset locus00594 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2771.fasta: *;
+  charset locus00595 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2772.fasta: *;
+  charset locus00596 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2775.fasta: *;
+  charset locus00597 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2776.fasta: *;
+  charset locus00598 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2777.fasta: *;
+  charset locus00599 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-277.fasta: *;
+  charset locus00600 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2782.fasta: *;
+  charset locus00601 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2783.fasta: *;
+  charset locus00602 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2786.fasta: *;
+  charset locus00603 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2789.fasta: *;
+  charset locus00604 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-278.fasta: *;
+  charset locus00605 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2791.fasta: *;
+  charset locus00606 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2792.fasta: *;
+  charset locus00607 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2794.fasta: *;
+  charset locus00608 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2799.fasta: *;
+  charset locus00609 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2800.fasta: *;
+  charset locus00610 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2804.fasta: *;
+  charset locus00611 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2807.fasta: *;
+  charset locus00612 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2814.fasta: *;
+  charset locus00613 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2820.fasta: *;
+  charset locus00614 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2826.fasta: *;
+  charset locus00615 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2829.fasta: *;
+  charset locus00616 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-282.fasta: *;
+  charset locus00617 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2837.fasta: *;
+  charset locus00618 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2843.fasta: *;
+  charset locus00619 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2847.fasta: *;
+  charset locus00620 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2850.fasta: *;
+  charset locus00621 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2852.fasta: *;
+  charset locus00622 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-285.fasta: *;
+  charset locus00623 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2870.fasta: *;
+  charset locus00624 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2872.fasta: *;
+  charset locus00625 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2874.fasta: *;
+  charset locus00626 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2884.fasta: *;
+  charset locus00627 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2892.fasta: *;
+  charset locus00628 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2893.fasta: *;
+  charset locus00629 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2894.fasta: *;
+  charset locus00630 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2896.fasta: *;
+  charset locus00631 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-28.fasta: *;
+  charset locus00632 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2907.fasta: *;
+  charset locus00633 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2911.fasta: *;
+  charset locus00634 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2913.fasta: *;
+  charset locus00635 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2914.fasta: *;
+  charset locus00636 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2916.fasta: *;
+  charset locus00637 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2917.fasta: *;
+  charset locus00638 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2919.fasta: *;
+  charset locus00639 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2922.fasta: *;
+  charset locus00640 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2923.fasta: *;
+  charset locus00641 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2924.fasta: *;
+  charset locus00642 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2927.fasta: *;
+  charset locus00643 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-292.fasta: *;
+  charset locus00644 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2936.fasta: *;
+  charset locus00645 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2938.fasta: *;
+  charset locus00646 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2939.fasta: *;
+  charset locus00647 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2942.fasta: *;
+  charset locus00648 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2944.fasta: *;
+  charset locus00649 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2945.fasta: *;
+  charset locus00650 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2946.fasta: *;
+  charset locus00651 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2951.fasta: *;
+  charset locus00652 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2960.fasta: *;
+  charset locus00653 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2966.fasta: *;
+  charset locus00654 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2972.fasta: *;
+  charset locus00655 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2973.fasta: *;
+  charset locus00656 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2976.fasta: *;
+  charset locus00657 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2979.fasta: *;
+  charset locus00658 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2980.fasta: *;
+  charset locus00659 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2982.fasta: *;
+  charset locus00660 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2984.fasta: *;
+  charset locus00661 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2985.fasta: *;
+  charset locus00662 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2988.fasta: *;
+  charset locus00663 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-298.fasta: *;
+  charset locus00664 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-2995.fasta: *;
+  charset locus00665 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-299.fasta: *;
+  charset locus00666 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3005.fasta: *;
+  charset locus00667 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3006.fasta: *;
+  charset locus00668 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3007.fasta: *;
+  charset locus00669 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3009.fasta: *;
+  charset locus00670 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3014.fasta: *;
+  charset locus00671 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3015.fasta: *;
+  charset locus00672 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3017.fasta: *;
+  charset locus00673 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3018.fasta: *;
+  charset locus00674 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3019.fasta: *;
+  charset locus00675 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3022.fasta: *;
+  charset locus00676 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3027.fasta: *;
+  charset locus00677 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3028.fasta: *;
+  charset locus00678 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3035.fasta: *;
+  charset locus00679 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3036.fasta: *;
+  charset locus00680 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3046.fasta: *;
+  charset locus00681 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-304.fasta: *;
+  charset locus00682 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3054.fasta: *;
+  charset locus00683 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3055.fasta: *;
+  charset locus00684 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3057.fasta: *;
+  charset locus00685 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3063.fasta: *;
+  charset locus00686 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3067.fasta: *;
+  charset locus00687 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3069.fasta: *;
+  charset locus00688 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-306.fasta: *;
+  charset locus00689 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3070.fasta: *;
+  charset locus00690 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3073.fasta: *;
+  charset locus00691 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3074.fasta: *;
+  charset locus00692 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3081.fasta: *;
+  charset locus00693 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3082.fasta: *;
+  charset locus00694 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3083.fasta: *;
+  charset locus00695 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3084.fasta: *;
+  charset locus00696 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3087.fasta: *;
+  charset locus00697 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3088.fasta: *;
+  charset locus00698 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-308.fasta: *;
+  charset locus00699 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3094.fasta: *;
+  charset locus00700 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3097.fasta: *;
+  charset locus00701 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3098.fasta: *;
+  charset locus00702 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-309.fasta: *;
+  charset locus00703 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-30.fasta: *;
+  charset locus00704 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3100.fasta: *;
+  charset locus00705 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3102.fasta: *;
+  charset locus00706 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3105.fasta: *;
+  charset locus00707 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3109.fasta: *;
+  charset locus00708 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3117.fasta: *;
+  charset locus00709 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-311.fasta: *;
+  charset locus00710 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3121.fasta: *;
+  charset locus00711 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-312.fasta: *;
+  charset locus00712 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3139.fasta: *;
+  charset locus00713 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3144.fasta: *;
+  charset locus00714 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3150.fasta: *;
+  charset locus00715 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3154.fasta: *;
+  charset locus00716 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3156.fasta: *;
+  charset locus00717 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3158.fasta: *;
+  charset locus00718 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3175.fasta: *;
+  charset locus00719 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3181.fasta: *;
+  charset locus00720 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3183.fasta: *;
+  charset locus00721 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3185.fasta: *;
+  charset locus00722 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3190.fasta: *;
+  charset locus00723 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3191.fasta: *;
+  charset locus00724 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3192.fasta: *;
+  charset locus00725 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3198.fasta: *;
+  charset locus00726 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-320.fasta: *;
+  charset locus00727 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3212.fasta: *;
+  charset locus00728 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3214.fasta: *;
+  charset locus00729 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3217.fasta: *;
+  charset locus00730 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3218.fasta: *;
+  charset locus00731 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3219.fasta: *;
+  charset locus00732 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-321.fasta: *;
+  charset locus00733 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3224.fasta: *;
+  charset locus00734 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3225.fasta: *;
+  charset locus00735 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3229.fasta: *;
+  charset locus00736 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3234.fasta: *;
+  charset locus00737 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3237.fasta: *;
+  charset locus00738 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-323.fasta: *;
+  charset locus00739 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3247.fasta: *;
+  charset locus00740 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-324.fasta: *;
+  charset locus00741 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3254.fasta: *;
+  charset locus00742 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-325.fasta: *;
+  charset locus00743 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3267.fasta: *;
+  charset locus00744 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3268.fasta: *;
+  charset locus00745 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-326.fasta: *;
+  charset locus00746 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3273.fasta: *;
+  charset locus00747 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3274.fasta: *;
+  charset locus00748 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3276.fasta: *;
+  charset locus00749 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3279.fasta: *;
+  charset locus00750 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3280.fasta: *;
+  charset locus00751 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3284.fasta: *;
+  charset locus00752 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3286.fasta: *;
+  charset locus00753 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3287.fasta: *;
+  charset locus00754 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3289.fasta: *;
+  charset locus00755 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3290.fasta: *;
+  charset locus00756 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3292.fasta: *;
+  charset locus00757 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3299.fasta: *;
+  charset locus00758 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3301.fasta: *;
+  charset locus00759 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3306.fasta: *;
+  charset locus00760 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3308.fasta: *;
+  charset locus00761 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3309.fasta: *;
+  charset locus00762 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3310.fasta: *;
+  charset locus00763 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3311.fasta: *;
+  charset locus00764 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3314.fasta: *;
+  charset locus00765 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3317.fasta: *;
+  charset locus00766 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3323.fasta: *;
+  charset locus00767 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3329.fasta: *;
+  charset locus00768 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-332.fasta: *;
+  charset locus00769 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3330.fasta: *;
+  charset locus00770 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3332.fasta: *;
+  charset locus00771 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3337.fasta: *;
+  charset locus00772 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-333.fasta: *;
+  charset locus00773 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3342.fasta: *;
+  charset locus00774 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3346.fasta: *;
+  charset locus00775 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3347.fasta: *;
+  charset locus00776 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3348.fasta: *;
+  charset locus00777 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3352.fasta: *;
+  charset locus00778 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3356.fasta: *;
+  charset locus00779 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3362.fasta: *;
+  charset locus00780 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3363.fasta: *;
+  charset locus00781 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3364.fasta: *;
+  charset locus00782 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3366.fasta: *;
+  charset locus00783 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3377.fasta: *;
+  charset locus00784 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3379.fasta: *;
+  charset locus00785 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3384.fasta: *;
+  charset locus00786 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-338.fasta: *;
+  charset locus00787 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3390.fasta: *;
+  charset locus00788 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3392.fasta: *;
+  charset locus00789 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3394.fasta: *;
+  charset locus00790 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3395.fasta: *;
+  charset locus00791 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3397.fasta: *;
+  charset locus00792 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3398.fasta: *;
+  charset locus00793 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3402.fasta: *;
+  charset locus00794 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3403.fasta: *;
+  charset locus00795 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3404.fasta: *;
+  charset locus00796 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3407.fasta: *;
+  charset locus00797 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-341.fasta: *;
+  charset locus00798 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3420.fasta: *;
+  charset locus00799 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3423.fasta: *;
+  charset locus00800 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3425.fasta: *;
+  charset locus00801 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3426.fasta: *;
+  charset locus00802 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3427.fasta: *;
+  charset locus00803 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3434.fasta: *;
+  charset locus00804 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3435.fasta: *;
+  charset locus00805 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3438.fasta: *;
+  charset locus00806 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3439.fasta: *;
+  charset locus00807 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3440.fasta: *;
+  charset locus00808 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3442.fasta: *;
+  charset locus00809 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3444.fasta: *;
+  charset locus00810 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3445.fasta: *;
+  charset locus00811 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3447.fasta: *;
+  charset locus00812 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3452.fasta: *;
+  charset locus00813 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3453.fasta: *;
+  charset locus00814 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3454.fasta: *;
+  charset locus00815 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3458.fasta: *;
+  charset locus00816 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3461.fasta: *;
+  charset locus00817 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3469.fasta: *;
+  charset locus00818 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3476.fasta: *;
+  charset locus00819 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3477.fasta: *;
+  charset locus00820 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3486.fasta: *;
+  charset locus00821 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3487.fasta: *;
+  charset locus00822 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3491.fasta: *;
+  charset locus00823 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3492.fasta: *;
+  charset locus00824 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3493.fasta: *;
+  charset locus00825 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3499.fasta: *;
+  charset locus00826 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-349.fasta: *;
+  charset locus00827 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3503.fasta: *;
+  charset locus00828 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3504.fasta: *;
+  charset locus00829 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3505.fasta: *;
+  charset locus00830 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3506.fasta: *;
+  charset locus00831 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3508.fasta: *;
+  charset locus00832 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-350.fasta: *;
+  charset locus00833 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3512.fasta: *;
+  charset locus00834 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3513.fasta: *;
+  charset locus00835 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3519.fasta: *;
+  charset locus00836 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-351.fasta: *;
+  charset locus00837 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3520.fasta: *;
+  charset locus00838 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3522.fasta: *;
+  charset locus00839 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3524.fasta: *;
+  charset locus00840 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3526.fasta: *;
+  charset locus00841 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3527.fasta: *;
+  charset locus00842 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3530.fasta: *;
+  charset locus00843 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3533.fasta: *;
+  charset locus00844 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3536.fasta: *;
+  charset locus00845 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-353.fasta: *;
+  charset locus00846 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3541.fasta: *;
+  charset locus00847 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3543.fasta: *;
+  charset locus00848 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3547.fasta: *;
+  charset locus00849 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3548.fasta: *;
+  charset locus00850 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3549.fasta: *;
+  charset locus00851 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3550.fasta: *;
+  charset locus00852 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3555.fasta: *;
+  charset locus00853 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3556.fasta: *;
+  charset locus00854 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-355.fasta: *;
+  charset locus00855 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3562.fasta: *;
+  charset locus00856 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3563.fasta: *;
+  charset locus00857 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3567.fasta: *;
+  charset locus00858 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3574.fasta: *;
+  charset locus00859 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3575.fasta: *;
+  charset locus00860 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3589.fasta: *;
+  charset locus00861 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-358.fasta: *;
+  charset locus00862 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3590.fasta: *;
+  charset locus00863 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3591.fasta: *;
+  charset locus00864 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3592.fasta: *;
+  charset locus00865 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3594.fasta: *;
+  charset locus00866 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3597.fasta: *;
+  charset locus00867 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3598.fasta: *;
+  charset locus00868 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3599.fasta: *;
+  charset locus00869 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3601.fasta: *;
+  charset locus00870 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3603.fasta: *;
+  charset locus00871 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3605.fasta: *;
+  charset locus00872 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3606.fasta: *;
+  charset locus00873 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3607.fasta: *;
+  charset locus00874 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3608.fasta: *;
+  charset locus00875 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3609.fasta: *;
+  charset locus00876 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3610.fasta: *;
+  charset locus00877 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3615.fasta: *;
+  charset locus00878 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3616.fasta: *;
+  charset locus00879 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3618.fasta: *;
+  charset locus00880 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3620.fasta: *;
+  charset locus00881 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3621.fasta: *;
+  charset locus00882 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3624.fasta: *;
+  charset locus00883 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3626.fasta: *;
+  charset locus00884 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3627.fasta: *;
+  charset locus00885 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3628.fasta: *;
+  charset locus00886 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3629.fasta: *;
+  charset locus00887 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3631.fasta: *;
+  charset locus00888 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3637.fasta: *;
+  charset locus00889 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3639.fasta: *;
+  charset locus00890 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3641.fasta: *;
+  charset locus00891 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3646.fasta: *;
+  charset locus00892 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3648.fasta: *;
+  charset locus00893 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3651.fasta: *;
+  charset locus00894 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3653.fasta: *;
+  charset locus00895 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3655.fasta: *;
+  charset locus00896 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3656.fasta: *;
+  charset locus00897 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3658.fasta: *;
+  charset locus00898 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3660.fasta: *;
+  charset locus00899 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3663.fasta: *;
+  charset locus00900 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3664.fasta: *;
+  charset locus00901 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3667.fasta: *;
+  charset locus00902 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3669.fasta: *;
+  charset locus00903 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-366.fasta: *;
+  charset locus00904 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3672.fasta: *;
+  charset locus00905 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3674.fasta: *;
+  charset locus00906 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3675.fasta: *;
+  charset locus00907 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3677.fasta: *;
+  charset locus00908 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3682.fasta: *;
+  charset locus00909 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3684.fasta: *;
+  charset locus00910 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3689.fasta: *;
+  charset locus00911 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3690.fasta: *;
+  charset locus00912 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3692.fasta: *;
+  charset locus00913 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3693.fasta: *;
+  charset locus00914 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3696.fasta: *;
+  charset locus00915 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3698.fasta: *;
+  charset locus00916 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3699.fasta: *;
+  charset locus00917 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3701.fasta: *;
+  charset locus00918 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3703.fasta: *;
+  charset locus00919 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3704.fasta: *;
+  charset locus00920 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3706.fasta: *;
+  charset locus00921 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3709.fasta: *;
+  charset locus00922 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-370.fasta: *;
+  charset locus00923 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3710.fasta: *;
+  charset locus00924 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3711.fasta: *;
+  charset locus00925 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3712.fasta: *;
+  charset locus00926 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3713.fasta: *;
+  charset locus00927 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3718.fasta: *;
+  charset locus00928 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-371.fasta: *;
+  charset locus00929 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3729.fasta: *;
+  charset locus00930 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-372.fasta: *;
+  charset locus00931 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3733.fasta: *;
+  charset locus00932 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-379.fasta: *;
+  charset locus00933 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-381.fasta: *;
+  charset locus00934 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-387.fasta: *;
+  charset locus00935 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-399.fasta: *;
+  charset locus00936 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-39.fasta: *;
+  charset locus00937 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-3.fasta: *;
+  charset locus00938 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-401.fasta: *;
+  charset locus00939 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-403.fasta: *;
+  charset locus00940 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-406.fasta: *;
+  charset locus00941 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-408.fasta: *;
+  charset locus00942 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-410.fasta: *;
+  charset locus00943 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-411.fasta: *;
+  charset locus00944 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-413.fasta: *;
+  charset locus00945 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-414.fasta: *;
+  charset locus00946 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-415.fasta: *;
+  charset locus00947 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-420.fasta: *;
+  charset locus00948 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-421.fasta: *;
+  charset locus00949 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-427.fasta: *;
+  charset locus00950 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-431.fasta: *;
+  charset locus00951 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-432.fasta: *;
+  charset locus00952 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-440.fasta: *;
+  charset locus00953 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-447.fasta: *;
+  charset locus00954 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-451.fasta: *;
+  charset locus00955 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-460.fasta: *;
+  charset locus00956 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-463.fasta: *;
+  charset locus00957 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-464.fasta: *;
+  charset locus00958 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-468.fasta: *;
+  charset locus00959 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-46.fasta: *;
+  charset locus00960 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-470.fasta: *;
+  charset locus00961 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-471.fasta: *;
+  charset locus00962 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-472.fasta: *;
+  charset locus00963 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-474.fasta: *;
+  charset locus00964 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-475.fasta: *;
+  charset locus00965 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-480.fasta: *;
+  charset locus00966 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-495.fasta: *;
+  charset locus00967 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-496.fasta: *;
+  charset locus00968 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-500.fasta: *;
+  charset locus00969 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-503.fasta: *;
+  charset locus00970 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-506.fasta: *;
+  charset locus00971 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-507.fasta: *;
+  charset locus00972 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-508.fasta: *;
+  charset locus00973 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-509.fasta: *;
+  charset locus00974 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-517.fasta: *;
+  charset locus00975 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-51.fasta: *;
+  charset locus00976 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-521.fasta: *;
+  charset locus00977 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-527.fasta: *;
+  charset locus00978 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-530.fasta: *;
+  charset locus00979 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-542.fasta: *;
+  charset locus00980 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-547.fasta: *;
+  charset locus00981 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-548.fasta: *;
+  charset locus00982 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-549.fasta: *;
+  charset locus00983 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-552.fasta: *;
+  charset locus00984 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-553.fasta: *;
+  charset locus00985 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-554.fasta: *;
+  charset locus00986 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-568.fasta: *;
+  charset locus00987 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-574.fasta: *;
+  charset locus00988 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-575.fasta: *;
+  charset locus00989 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-576.fasta: *;
+  charset locus00990 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-578.fasta: *;
+  charset locus00991 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-580.fasta: *;
+  charset locus00992 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-586.fasta: *;
+  charset locus00993 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-587.fasta: *;
+  charset locus00994 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-590.fasta: *;
+  charset locus00995 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-591.fasta: *;
+  charset locus00996 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-592.fasta: *;
+  charset locus00997 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-594.fasta: *;
+  charset locus00998 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-595.fasta: *;
+  charset locus00999 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-5.fasta: *;
+  charset locus01000 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-600.fasta: *;
+  charset locus01001 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-601.fasta: *;
+  charset locus01002 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-607.fasta: *;
+  charset locus01003 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-611.fasta: *;
+  charset locus01004 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-615.fasta: *;
+  charset locus01005 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-616.fasta: *;
+  charset locus01006 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-619.fasta: *;
+  charset locus01007 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-620.fasta: *;
+  charset locus01008 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-621.fasta: *;
+  charset locus01009 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-623.fasta: *;
+  charset locus01010 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-626.fasta: *;
+  charset locus01011 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-628.fasta: *;
+  charset locus01012 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-630.fasta: *;
+  charset locus01013 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-632.fasta: *;
+  charset locus01014 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-637.fasta: *;
+  charset locus01015 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-638.fasta: *;
+  charset locus01016 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-639.fasta: *;
+  charset locus01017 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-646.fasta: *;
+  charset locus01018 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-649.fasta: *;
+  charset locus01019 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-655.fasta: *;
+  charset locus01020 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-656.fasta: *;
+  charset locus01021 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-657.fasta: *;
+  charset locus01022 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-658.fasta: *;
+  charset locus01023 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-670.fasta: *;
+  charset locus01024 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-678.fasta: *;
+  charset locus01025 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-680.fasta: *;
+  charset locus01026 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-681.fasta: *;
+  charset locus01027 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-688.fasta: *;
+  charset locus01028 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-689.fasta: *;
+  charset locus01029 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-691.fasta: *;
+  charset locus01030 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-692.fasta: *;
+  charset locus01031 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-699.fasta: *;
+  charset locus01032 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-6.fasta: *;
+  charset locus01033 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-700.fasta: *;
+  charset locus01034 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-703.fasta: *;
+  charset locus01035 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-707.fasta: *;
+  charset locus01036 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-708.fasta: *;
+  charset locus01037 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-70.fasta: *;
+  charset locus01038 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-711.fasta: *;
+  charset locus01039 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-716.fasta: *;
+  charset locus01040 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-718.fasta: *;
+  charset locus01041 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-720.fasta: *;
+  charset locus01042 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-728.fasta: *;
+  charset locus01043 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-729.fasta: *;
+  charset locus01044 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-730.fasta: *;
+  charset locus01045 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-733.fasta: *;
+  charset locus01046 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-735.fasta: *;
+  charset locus01047 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-737.fasta: *;
+  charset locus01048 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-738.fasta: *;
+  charset locus01049 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-742.fasta: *;
+  charset locus01050 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-743.fasta: *;
+  charset locus01051 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-747.fasta: *;
+  charset locus01052 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-752.fasta: *;
+  charset locus01053 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-754.fasta: *;
+  charset locus01054 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-756.fasta: *;
+  charset locus01055 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-760.fasta: *;
+  charset locus01056 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-767.fasta: *;
+  charset locus01057 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-768.fasta: *;
+  charset locus01058 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-780.fasta: *;
+  charset locus01059 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-781.fasta: *;
+  charset locus01060 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-782.fasta: *;
+  charset locus01061 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-799.fasta: *;
+  charset locus01062 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-801.fasta: *;
+  charset locus01063 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-805.fasta: *;
+  charset locus01064 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-80.fasta: *;
+  charset locus01065 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-810.fasta: *;
+  charset locus01066 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-811.fasta: *;
+  charset locus01067 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-818.fasta: *;
+  charset locus01068 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-819.fasta: *;
+  charset locus01069 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-81.fasta: *;
+  charset locus01070 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-822.fasta: *;
+  charset locus01071 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-830.fasta: *;
+  charset locus01072 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-834.fasta: *;
+  charset locus01073 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-836.fasta: *;
+  charset locus01074 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-839.fasta: *;
+  charset locus01075 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-83.fasta: *;
+  charset locus01076 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-840.fasta: *;
+  charset locus01077 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-846.fasta: *;
+  charset locus01078 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-847.fasta: *;
+  charset locus01079 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-849.fasta: *;
+  charset locus01080 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-857.fasta: *;
+  charset locus01081 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-858.fasta: *;
+  charset locus01082 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-859.fasta: *;
+  charset locus01083 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-85.fasta: *;
+  charset locus01084 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-860.fasta: *;
+  charset locus01085 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-862.fasta: *;
+  charset locus01086 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-863.fasta: *;
+  charset locus01087 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-865.fasta: *;
+  charset locus01088 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-873.fasta: *;
+  charset locus01089 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-874.fasta: *;
+  charset locus01090 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-876.fasta: *;
+  charset locus01091 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-880.fasta: *;
+  charset locus01092 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-886.fasta: *;
+  charset locus01093 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-888.fasta: *;
+  charset locus01094 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-891.fasta: *;
+  charset locus01095 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-892.fasta: *;
+  charset locus01096 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-899.fasta: *;
+  charset locus01097 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-89.fasta: *;
+  charset locus01098 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-900.fasta: *;
+  charset locus01099 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-901.fasta: *;
+  charset locus01100 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-902.fasta: *;
+  charset locus01101 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-905.fasta: *;
+  charset locus01102 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-909.fasta: *;
+  charset locus01103 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-90.fasta: *;
+  charset locus01104 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-913.fasta: *;
+  charset locus01105 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-914.fasta: *;
+  charset locus01106 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-915.fasta: *;
+  charset locus01107 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-917.fasta: *;
+  charset locus01108 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-919.fasta: *;
+  charset locus01109 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-920.fasta: *;
+  charset locus01110 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-922.fasta: *;
+  charset locus01111 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-924.fasta: *;
+  charset locus01112 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-926.fasta: *;
+  charset locus01113 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-931.fasta: *;
+  charset locus01114 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-934.fasta: *;
+  charset locus01115 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-935.fasta: *;
+  charset locus01116 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-941.fasta: *;
+  charset locus01117 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-947.fasta: *;
+  charset locus01118 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-949.fasta: *;
+  charset locus01119 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-94.fasta: *;
+  charset locus01120 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-950.fasta: *;
+  charset locus01121 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-951.fasta: *;
+  charset locus01122 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-955.fasta: *;
+  charset locus01123 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-958.fasta: *;
+  charset locus01124 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-959.fasta: *;
+  charset locus01125 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-95.fasta: *;
+  charset locus01126 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-963.fasta: *;
+  charset locus01127 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-964.fasta: *;
+  charset locus01128 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-967.fasta: *;
+  charset locus01129 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-970.fasta: *;
+  charset locus01130 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-971.fasta: *;
+  charset locus01131 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-973.fasta: *;
+  charset locus01132 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-974.fasta: *;
+  charset locus01133 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-976.fasta: *;
+  charset locus01134 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-981.fasta: *;
+  charset locus01135 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-983.fasta: *;
+  charset locus01136 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-989.fasta: *;
+  charset locus01137 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-990.fasta: *;
+  charset locus01138 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-994.fasta: *;
+  charset locus01139 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-995.fasta: *;
+  charset locus01140 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-999.fasta: *;
+  charset locus01141 = /fs/cbcb-lab/ekmolloy/yliu1276/final_bio/fish/pipeline_output/pruned_seqs/uce-9.fasta: *;
+  charpartition loci =
+    GTR+G: locus00001,
+    GTR+G: locus00002,
+    GTR+G: locus00003,
+    GTR+G: locus00004,
+    GTR+G: locus00005,
+    GTR+G: locus00006,
+    GTR+G: locus00007,
+    GTR+G: locus00008,
+    GTR+G: locus00009,
+    GTR+G: locus00010,
+    GTR+G: locus00011,
+    GTR+G: locus00012,
+    GTR+G: locus00013,
+    GTR+G: locus00014,
+    GTR+G: locus00015,
+    GTR+G: locus00016,
+    GTR+G: locus00017,
+    GTR+G: locus00018,
+    GTR+G: locus00019,
+    GTR+G: locus00020,
+    GTR+G: locus00021,
+    GTR+G: locus00022,
+    GTR+G: locus00023,
+    GTR+G: locus00024,
+    GTR+G: locus00025,
+    GTR+G: locus00026,
+    GTR+G: locus00027,
+    GTR+G: locus00028,
+    GTR+G: locus00029,
+    GTR+G: locus00030,
+    GTR+G: locus00031,
+    GTR+G: locus00032,
+    GTR+G: locus00033,
+    GTR+G: locus00034,
+    GTR+G: locus00035,
+    GTR+G: locus00036,
+    GTR+G: locus00037,
+    GTR+G: locus00038,
+    GTR+G: locus00039,
+    GTR+G: locus00040,
+    GTR+G: locus00041,
+    GTR+G: locus00042,
+    GTR+G: locus00043,
+    GTR+G: locus00044,
+    GTR+G: locus00045,
+    GTR+G: locus00046,
+    GTR+G: locus00047,
+    GTR+G: locus00048,
+    GTR+G: locus00049,
+    GTR+G: locus00050,
+    GTR+G: locus00051,
+    GTR+G: locus00052,
+    GTR+G: locus00053,
+    GTR+G: locus00054,
+    GTR+G: locus00055,
+    GTR+G: locus00056,
+    GTR+G: locus00057,
+    GTR+G: locus00058,
+    GTR+G: locus00059,
+    GTR+G: locus00060,
+    GTR+G: locus00061,
+    GTR+G: locus00062,
+    GTR+G: locus00063,
+    GTR+G: locus00064,
+    GTR+G: locus00065,
+    GTR+G: locus00066,
+    GTR+G: locus00067,
+    GTR+G: locus00068,
+    GTR+G: locus00069,
+    GTR+G: locus00070,
+    GTR+G: locus00071,
+    GTR+G: locus00072,
+    GTR+G: locus00073,
+    GTR+G: locus00074,
+    GTR+G: locus00075,
+    GTR+G: locus00076,
+    GTR+G: locus00077,
+    GTR+G: locus00078,
+    GTR+G: locus00079,
+    GTR+G: locus00080,
+    GTR+G: locus00081,
+    GTR+G: locus00082,
+    GTR+G: locus00083,
+    GTR+G: locus00084,
+    GTR+G: locus00085,
+    GTR+G: locus00086,
+    GTR+G: locus00087,
+    GTR+G: locus00088,
+    GTR+G: locus00089,
+    GTR+G: locus00090,
+    GTR+G: locus00091,
+    GTR+G: locus00092,
+    GTR+G: locus00093,
+    GTR+G: locus00094,
+    GTR+G: locus00095,
+    GTR+G: locus00096,
+    GTR+G: locus00097,
+    GTR+G: locus00098,
+    GTR+G: locus00099,
+    GTR+G: locus00100,
+    GTR+G: locus00101,
+    GTR+G: locus00102,
+    GTR+G: locus00103,
+    GTR+G: locus00104,
+    GTR+G: locus00105,
+    GTR+G: locus00106,
+    GTR+G: locus00107,
+    GTR+G: locus00108,
+    GTR+G: locus00109,
+    GTR+G: locus00110,
+    GTR+G: locus00111,
+    GTR+G: locus00112,
+    GTR+G: locus00113,
+    GTR+G: locus00114,
+    GTR+G: locus00115,
+    GTR+G: locus00116,
+    GTR+G: locus00117,
+    GTR+G: locus00118,
+    GTR+G: locus00119,
+    GTR+G: locus00120,
+    GTR+G: locus00121,
+    GTR+G: locus00122,
+    GTR+G: locus00123,
+    GTR+G: locus00124,
+    GTR+G: locus00125,
+    GTR+G: locus00126,
+    GTR+G: locus00127,
+    GTR+G: locus00128,
+    GTR+G: locus00129,
+    GTR+G: locus00130,
+    GTR+G: locus00131,
+    GTR+G: locus00132,
+    GTR+G: locus00133,
+    GTR+G: locus00134,
+    GTR+G: locus00135,
+    GTR+G: locus00136,
+    GTR+G: locus00137,
+    GTR+G: locus00138,
+    GTR+G: locus00139,
+    GTR+G: locus00140,
+    GTR+G: locus00141,
+    GTR+G: locus00142,
+    GTR+G: locus00143,
+    GTR+G: locus00144,
+    GTR+G: locus00145,
+    GTR+G: locus00146,
+    GTR+G: locus00147,
+    GTR+G: locus00148,
+    GTR+G: locus00149,
+    GTR+G: locus00150,
+    GTR+G: locus00151,
+    GTR+G: locus00152,
+    GTR+G: locus00153,
+    GTR+G: locus00154,
+    GTR+G: locus00155,
+    GTR+G: locus00156,
+    GTR+G: locus00157,
+    GTR+G: locus00158,
+    GTR+G: locus00159,
+    GTR+G: locus00160,
+    GTR+G: locus00161,
+    GTR+G: locus00162,
+    GTR+G: locus00163,
+    GTR+G: locus00164,
+    GTR+G: locus00165,
+    GTR+G: locus00166,
+    GTR+G: locus00167,
+    GTR+G: locus00168,
+    GTR+G: locus00169,
+    GTR+G: locus00170,
+    GTR+G: locus00171,
+    GTR+G: locus00172,
+    GTR+G: locus00173,
+    GTR+G: locus00174,
+    GTR+G: locus00175,
+    GTR+G: locus00176,
+    GTR+G: locus00177,
+    GTR+G: locus00178,
+    GTR+G: locus00179,
+    GTR+G: locus00180,
+    GTR+G: locus00181,
+    GTR+G: locus00182,
+    GTR+G: locus00183,
+    GTR+G: locus00184,
+    GTR+G: locus00185,
+    GTR+G: locus00186,
+    GTR+G: locus00187,
+    GTR+G: locus00188,
+    GTR+G: locus00189,
+    GTR+G: locus00190,
+    GTR+G: locus00191,
+    GTR+G: locus00192,
+    GTR+G: locus00193,
+    GTR+G: locus00194,
+    GTR+G: locus00195,
+    GTR+G: locus00196,
+    GTR+G: locus00197,
+    GTR+G: locus00198,
+    GTR+G: locus00199,
+    GTR+G: locus00200,
+    GTR+G: locus00201,
+    GTR+G: locus00202,
+    GTR+G: locus00203,
+    GTR+G: locus00204,
+    GTR+G: locus00205,
+    GTR+G: locus00206,
+    GTR+G: locus00207,
+    GTR+G: locus00208,
+    GTR+G: locus00209,
+    GTR+G: locus00210,
+    GTR+G: locus00211,
+    GTR+G: locus00212,
+    GTR+G: locus00213,
+    GTR+G: locus00214,
+    GTR+G: locus00215,
+    GTR+G: locus00216,
+    GTR+G: locus00217,
+    GTR+G: locus00218,
+    GTR+G: locus00219,
+    GTR+G: locus00220,
+    GTR+G: locus00221,
+    GTR+G: locus00222,
+    GTR+G: locus00223,
+    GTR+G: locus00224,
+    GTR+G: locus00225,
+    GTR+G: locus00226,
+    GTR+G: locus00227,
+    GTR+G: locus00228,
+    GTR+G: locus00229,
+    GTR+G: locus00230,
+    GTR+G: locus00231,
+    GTR+G: locus00232,
+    GTR+G: locus00233,
+    GTR+G: locus00234,
+    GTR+G: locus00235,
+    GTR+G: locus00236,
+    GTR+G: locus00237,
+    GTR+G: locus00238,
+    GTR+G: locus00239,
+    GTR+G: locus00240,
+    GTR+G: locus00241,
+    GTR+G: locus00242,
+    GTR+G: locus00243,
+    GTR+G: locus00244,
+    GTR+G: locus00245,
+    GTR+G: locus00246,
+    GTR+G: locus00247,
+    GTR+G: locus00248,
+    GTR+G: locus00249,
+    GTR+G: locus00250,
+    GTR+G: locus00251,
+    GTR+G: locus00252,
+    GTR+G: locus00253,
+    GTR+G: locus00254,
+    GTR+G: locus00255,
+    GTR+G: locus00256,
+    GTR+G: locus00257,
+    GTR+G: locus00258,
+    GTR+G: locus00259,
+    GTR+G: locus00260,
+    GTR+G: locus00261,
+    GTR+G: locus00262,
+    GTR+G: locus00263,
+    GTR+G: locus00264,
+    GTR+G: locus00265,
+    GTR+G: locus00266,
+    GTR+G: locus00267,
+    GTR+G: locus00268,
+    GTR+G: locus00269,
+    GTR+G: locus00270,
+    GTR+G: locus00271,
+    GTR+G: locus00272,
+    GTR+G: locus00273,
+    GTR+G: locus00274,
+    GTR+G: locus00275,
+    GTR+G: locus00276,
+    GTR+G: locus00277,
+    GTR+G: locus00278,
+    GTR+G: locus00279,
+    GTR+G: locus00280,
+    GTR+G: locus00281,
+    GTR+G: locus00282,
+    GTR+G: locus00283,
+    GTR+G: locus00284,
+    GTR+G: locus00285,
+    GTR+G: locus00286,
+    GTR+G: locus00287,
+    GTR+G: locus00288,
+    GTR+G: locus00289,
+    GTR+G: locus00290,
+    GTR+G: locus00291,
+    GTR+G: locus00292,
+    GTR+G: locus00293,
+    GTR+G: locus00294,
+    GTR+G: locus00295,
+    GTR+G: locus00296,
+    GTR+G: locus00297,
+    GTR+G: locus00298,
+    GTR+G: locus00299,
+    GTR+G: locus00300,
+    GTR+G: locus00301,
+    GTR+G: locus00302,
+    GTR+G: locus00303,
+    GTR+G: locus00304,
+    GTR+G: locus00305,
+    GTR+G: locus00306,
+    GTR+G: locus00307,
+    GTR+G: locus00308,
+    GTR+G: locus00309,
+    GTR+G: locus00310,
+    GTR+G: locus00311,
+    GTR+G: locus00312,
+    GTR+G: locus00313,
+    GTR+G: locus00314,
+    GTR+G: locus00315,
+    GTR+G: locus00316,
+    GTR+G: locus00317,
+    GTR+G: locus00318,
+    GTR+G: locus00319,
+    GTR+G: locus00320,
+    GTR+G: locus00321,
+    GTR+G: locus00322,
+    GTR+G: locus00323,
+    GTR+G: locus00324,
+    GTR+G: locus00325,
+    GTR+G: locus00326,
+    GTR+G: locus00327,
+    GTR+G: locus00328,
+    GTR+G: locus00329,
+    GTR+G: locus00330,
+    GTR+G: locus00331,
+    GTR+G: locus00332,
+    GTR+G: locus00333,
+    GTR+G: locus00334,
+    GTR+G: locus00335,
+    GTR+G: locus00336,
+    GTR+G: locus00337,
+    GTR+G: locus00338,
+    GTR+G: locus00339,
+    GTR+G: locus00340,
+    GTR+G: locus00341,
+    GTR+G: locus00342,
+    GTR+G: locus00343,
+    GTR+G: locus00344,
+    GTR+G: locus00345,
+    GTR+G: locus00346,
+    GTR+G: locus00347,
+    GTR+G: locus00348,
+    GTR+G: locus00349,
+    GTR+G: locus00350,
+    GTR+G: locus00351,
+    GTR+G: locus00352,
+    GTR+G: locus00353,
+    GTR+G: locus00354,
+    GTR+G: locus00355,
+    GTR+G: locus00356,
+    GTR+G: locus00357,
+    GTR+G: locus00358,
+    GTR+G: locus00359,
+    GTR+G: locus00360,
+    GTR+G: locus00361,
+    GTR+G: locus00362,
+    GTR+G: locus00363,
+    GTR+G: locus00364,
+    GTR+G: locus00365,
+    GTR+G: locus00366,
+    GTR+G: locus00367,
+    GTR+G: locus00368,
+    GTR+G: locus00369,
+    GTR+G: locus00370,
+    GTR+G: locus00371,
+    GTR+G: locus00372,
+    GTR+G: locus00373,
+    GTR+G: locus00374,
+    GTR+G: locus00375,
+    GTR+G: locus00376,
+    GTR+G: locus00377,
+    GTR+G: locus00378,
+    GTR+G: locus00379,
+    GTR+G: locus00380,
+    GTR+G: locus00381,
+    GTR+G: locus00382,
+    GTR+G: locus00383,
+    GTR+G: locus00384,
+    GTR+G: locus00385,
+    GTR+G: locus00386,
+    GTR+G: locus00387,
+    GTR+G: locus00388,
+    GTR+G: locus00389,
+    GTR+G: locus00390,
+    GTR+G: locus00391,
+    GTR+G: locus00392,
+    GTR+G: locus00393,
+    GTR+G: locus00394,
+    GTR+G: locus00395,
+    GTR+G: locus00396,
+    GTR+G: locus00397,
+    GTR+G: locus00398,
+    GTR+G: locus00399,
+    GTR+G: locus00400,
+    GTR+G: locus00401,
+    GTR+G: locus00402,
+    GTR+G: locus00403,
+    GTR+G: locus00404,
+    GTR+G: locus00405,
+    GTR+G: locus00406,
+    GTR+G: locus00407,
+    GTR+G: locus00408,
+    GTR+G: locus00409,
+    GTR+G: locus00410,
+    GTR+G: locus00411,
+    GTR+G: locus00412,
+    GTR+G: locus00413,
+    GTR+G: locus00414,
+    GTR+G: locus00415,
+    GTR+G: locus00416,
+    GTR+G: locus00417,
+    GTR+G: locus00418,
+    GTR+G: locus00419,
+    GTR+G: locus00420,
+    GTR+G: locus00421,
+    GTR+G: locus00422,
+    GTR+G: locus00423,
+    GTR+G: locus00424,
+    GTR+G: locus00425,
+    GTR+G: locus00426,
+    GTR+G: locus00427,
+    GTR+G: locus00428,
+    GTR+G: locus00429,
+    GTR+G: locus00430,
+    GTR+G: locus00431,
+    GTR+G: locus00432,
+    GTR+G: locus00433,
+    GTR+G: locus00434,
+    GTR+G: locus00435,
+    GTR+G: locus00436,
+    GTR+G: locus00437,
+    GTR+G: locus00438,
+    GTR+G: locus00439,
+    GTR+G: locus00440,
+    GTR+G: locus00441,
+    GTR+G: locus00442,
+    GTR+G: locus00443,
+    GTR+G: locus00444,
+    GTR+G: locus00445,
+    GTR+G: locus00446,
+    GTR+G: locus00447,
+    GTR+G: locus00448,
+    GTR+G: locus00449,
+    GTR+G: locus00450,
+    GTR+G: locus00451,
+    GTR+G: locus00452,
+    GTR+G: locus00453,
+    GTR+G: locus00454,
+    GTR+G: locus00455,
+    GTR+G: locus00456,
+    GTR+G: locus00457,
+    GTR+G: locus00458,
+    GTR+G: locus00459,
+    GTR+G: locus00460,
+    GTR+G: locus00461,
+    GTR+G: locus00462,
+    GTR+G: locus00463,
+    GTR+G: locus00464,
+    GTR+G: locus00465,
+    GTR+G: locus00466,
+    GTR+G: locus00467,
+    GTR+G: locus00468,
+    GTR+G: locus00469,
+    GTR+G: locus00470,
+    GTR+G: locus00471,
+    GTR+G: locus00472,
+    GTR+G: locus00473,
+    GTR+G: locus00474,
+    GTR+G: locus00475,
+    GTR+G: locus00476,
+    GTR+G: locus00477,
+    GTR+G: locus00478,
+    GTR+G: locus00479,
+    GTR+G: locus00480,
+    GTR+G: locus00481,
+    GTR+G: locus00482,
+    GTR+G: locus00483,
+    GTR+G: locus00484,
+    GTR+G: locus00485,
+    GTR+G: locus00486,
+    GTR+G: locus00487,
+    GTR+G: locus00488,
+    GTR+G: locus00489,
+    GTR+G: locus00490,
+    GTR+G: locus00491,
+    GTR+G: locus00492,
+    GTR+G: locus00493,
+    GTR+G: locus00494,
+    GTR+G: locus00495,
+    GTR+G: locus00496,
+    GTR+G: locus00497,
+    GTR+G: locus00498,
+    GTR+G: locus00499,
+    GTR+G: locus00500,
+    GTR+G: locus00501,
+    GTR+G: locus00502,
+    GTR+G: locus00503,
+    GTR+G: locus00504,
+    GTR+G: locus00505,
+    GTR+G: locus00506,
+    GTR+G: locus00507,
+    GTR+G: locus00508,
+    GTR+G: locus00509,
+    GTR+G: locus00510,
+    GTR+G: locus00511,
+    GTR+G: locus00512,
+    GTR+G: locus00513,
+    GTR+G: locus00514,
+    GTR+G: locus00515,
+    GTR+G: locus00516,
+    GTR+G: locus00517,
+    GTR+G: locus00518,
+    GTR+G: locus00519,
+    GTR+G: locus00520,
+    GTR+G: locus00521,
+    GTR+G: locus00522,
+    GTR+G: locus00523,
+    GTR+G: locus00524,
+    GTR+G: locus00525,
+    GTR+G: locus00526,
+    GTR+G: locus00527,
+    GTR+G: locus00528,
+    GTR+G: locus00529,
+    GTR+G: locus00530,
+    GTR+G: locus00531,
+    GTR+G: locus00532,
+    GTR+G: locus00533,
+    GTR+G: locus00534,
+    GTR+G: locus00535,
+    GTR+G: locus00536,
+    GTR+G: locus00537,
+    GTR+G: locus00538,
+    GTR+G: locus00539,
+    GTR+G: locus00540,
+    GTR+G: locus00541,
+    GTR+G: locus00542,
+    GTR+G: locus00543,
+    GTR+G: locus00544,
+    GTR+G: locus00545,
+    GTR+G: locus00546,
+    GTR+G: locus00547,
+    GTR+G: locus00548,
+    GTR+G: locus00549,
+    GTR+G: locus00550,
+    GTR+G: locus00551,
+    GTR+G: locus00552,
+    GTR+G: locus00553,
+    GTR+G: locus00554,
+    GTR+G: locus00555,
+    GTR+G: locus00556,
+    GTR+G: locus00557,
+    GTR+G: locus00558,
+    GTR+G: locus00559,
+    GTR+G: locus00560,
+    GTR+G: locus00561,
+    GTR+G: locus00562,
+    GTR+G: locus00563,
+    GTR+G: locus00564,
+    GTR+G: locus00565,
+    GTR+G: locus00566,
+    GTR+G: locus00567,
+    GTR+G: locus00568,
+    GTR+G: locus00569,
+    GTR+G: locus00570,
+    GTR+G: locus00571,
+    GTR+G: locus00572,
+    GTR+G: locus00573,
+    GTR+G: locus00574,
+    GTR+G: locus00575,
+    GTR+G: locus00576,
+    GTR+G: locus00577,
+    GTR+G: locus00578,
+    GTR+G: locus00579,
+    GTR+G: locus00580,
+    GTR+G: locus00581,
+    GTR+G: locus00582,
+    GTR+G: locus00583,
+    GTR+G: locus00584,
+    GTR+G: locus00585,
+    GTR+G: locus00586,
+    GTR+G: locus00587,
+    GTR+G: locus00588,
+    GTR+G: locus00589,
+    GTR+G: locus00590,
+    GTR+G: locus00591,
+    GTR+G: locus00592,
+    GTR+G: locus00593,
+    GTR+G: locus00594,
+    GTR+G: locus00595,
+    GTR+G: locus00596,
+    GTR+G: locus00597,
+    GTR+G: locus00598,
+    GTR+G: locus00599,
+    GTR+G: locus00600,
+    GTR+G: locus00601,
+    GTR+G: locus00602,
+    GTR+G: locus00603,
+    GTR+G: locus00604,
+    GTR+G: locus00605,
+    GTR+G: locus00606,
+    GTR+G: locus00607,
+    GTR+G: locus00608,
+    GTR+G: locus00609,
+    GTR+G: locus00610,
+    GTR+G: locus00611,
+    GTR+G: locus00612,
+    GTR+G: locus00613,
+    GTR+G: locus00614,
+    GTR+G: locus00615,
+    GTR+G: locus00616,
+    GTR+G: locus00617,
+    GTR+G: locus00618,
+    GTR+G: locus00619,
+    GTR+G: locus00620,
+    GTR+G: locus00621,
+    GTR+G: locus00622,
+    GTR+G: locus00623,
+    GTR+G: locus00624,
+    GTR+G: locus00625,
+    GTR+G: locus00626,
+    GTR+G: locus00627,
+    GTR+G: locus00628,
+    GTR+G: locus00629,
+    GTR+G: locus00630,
+    GTR+G: locus00631,
+    GTR+G: locus00632,
+    GTR+G: locus00633,
+    GTR+G: locus00634,
+    GTR+G: locus00635,
+    GTR+G: locus00636,
+    GTR+G: locus00637,
+    GTR+G: locus00638,
+    GTR+G: locus00639,
+    GTR+G: locus00640,
+    GTR+G: locus00641,
+    GTR+G: locus00642,
+    GTR+G: locus00643,
+    GTR+G: locus00644,
+    GTR+G: locus00645,
+    GTR+G: locus00646,
+    GTR+G: locus00647,
+    GTR+G: locus00648,
+    GTR+G: locus00649,
+    GTR+G: locus00650,
+    GTR+G: locus00651,
+    GTR+G: locus00652,
+    GTR+G: locus00653,
+    GTR+G: locus00654,
+    GTR+G: locus00655,
+    GTR+G: locus00656,
+    GTR+G: locus00657,
+    GTR+G: locus00658,
+    GTR+G: locus00659,
+    GTR+G: locus00660,
+    GTR+G: locus00661,
+    GTR+G: locus00662,
+    GTR+G: locus00663,
+    GTR+G: locus00664,
+    GTR+G: locus00665,
+    GTR+G: locus00666,
+    GTR+G: locus00667,
+    GTR+G: locus00668,
+    GTR+G: locus00669,
+    GTR+G: locus00670,
+    GTR+G: locus00671,
+    GTR+G: locus00672,
+    GTR+G: locus00673,
+    GTR+G: locus00674,
+    GTR+G: locus00675,
+    GTR+G: locus00676,
+    GTR+G: locus00677,
+    GTR+G: locus00678,
+    GTR+G: locus00679,
+    GTR+G: locus00680,
+    GTR+G: locus00681,
+    GTR+G: locus00682,
+    GTR+G: locus00683,
+    GTR+G: locus00684,
+    GTR+G: locus00685,
+    GTR+G: locus00686,
+    GTR+G: locus00687,
+    GTR+G: locus00688,
+    GTR+G: locus00689,
+    GTR+G: locus00690,
+    GTR+G: locus00691,
+    GTR+G: locus00692,
+    GTR+G: locus00693,
+    GTR+G: locus00694,
+    GTR+G: locus00695,
+    GTR+G: locus00696,
+    GTR+G: locus00697,
+    GTR+G: locus00698,
+    GTR+G: locus00699,
+    GTR+G: locus00700,
+    GTR+G: locus00701,
+    GTR+G: locus00702,
+    GTR+G: locus00703,
+    GTR+G: locus00704,
+    GTR+G: locus00705,
+    GTR+G: locus00706,
+    GTR+G: locus00707,
+    GTR+G: locus00708,
+    GTR+G: locus00709,
+    GTR+G: locus00710,
+    GTR+G: locus00711,
+    GTR+G: locus00712,
+    GTR+G: locus00713,
+    GTR+G: locus00714,
+    GTR+G: locus00715,
+    GTR+G: locus00716,
+    GTR+G: locus00717,
+    GTR+G: locus00718,
+    GTR+G: locus00719,
+    GTR+G: locus00720,
+    GTR+G: locus00721,
+    GTR+G: locus00722,
+    GTR+G: locus00723,
+    GTR+G: locus00724,
+    GTR+G: locus00725,
+    GTR+G: locus00726,
+    GTR+G: locus00727,
+    GTR+G: locus00728,
+    GTR+G: locus00729,
+    GTR+G: locus00730,
+    GTR+G: locus00731,
+    GTR+G: locus00732,
+    GTR+G: locus00733,
+    GTR+G: locus00734,
+    GTR+G: locus00735,
+    GTR+G: locus00736,
+    GTR+G: locus00737,
+    GTR+G: locus00738,
+    GTR+G: locus00739,
+    GTR+G: locus00740,
+    GTR+G: locus00741,
+    GTR+G: locus00742,
+    GTR+G: locus00743,
+    GTR+G: locus00744,
+    GTR+G: locus00745,
+    GTR+G: locus00746,
+    GTR+G: locus00747,
+    GTR+G: locus00748,
+    GTR+G: locus00749,
+    GTR+G: locus00750,
+    GTR+G: locus00751,
+    GTR+G: locus00752,
+    GTR+G: locus00753,
+    GTR+G: locus00754,
+    GTR+G: locus00755,
+    GTR+G: locus00756,
+    GTR+G: locus00757,
+    GTR+G: locus00758,
+    GTR+G: locus00759,
+    GTR+G: locus00760,
+    GTR+G: locus00761,
+    GTR+G: locus00762,
+    GTR+G: locus00763,
+    GTR+G: locus00764,
+    GTR+G: locus00765,
+    GTR+G: locus00766,
+    GTR+G: locus00767,
+    GTR+G: locus00768,
+    GTR+G: locus00769,
+    GTR+G: locus00770,
+    GTR+G: locus00771,
+    GTR+G: locus00772,
+    GTR+G: locus00773,
+    GTR+G: locus00774,
+    GTR+G: locus00775,
+    GTR+G: locus00776,
+    GTR+G: locus00777,
+    GTR+G: locus00778,
+    GTR+G: locus00779,
+    GTR+G: locus00780,
+    GTR+G: locus00781,
+    GTR+G: locus00782,
+    GTR+G: locus00783,
+    GTR+G: locus00784,
+    GTR+G: locus00785,
+    GTR+G: locus00786,
+    GTR+G: locus00787,
+    GTR+G: locus00788,
+    GTR+G: locus00789,
+    GTR+G: locus00790,
+    GTR+G: locus00791,
+    GTR+G: locus00792,
+    GTR+G: locus00793,
+    GTR+G: locus00794,
+    GTR+G: locus00795,
+    GTR+G: locus00796,
+    GTR+G: locus00797,
+    GTR+G: locus00798,
+    GTR+G: locus00799,
+    GTR+G: locus00800,
+    GTR+G: locus00801,
+    GTR+G: locus00802,
+    GTR+G: locus00803,
+    GTR+G: locus00804,
+    GTR+G: locus00805,
+    GTR+G: locus00806,
+    GTR+G: locus00807,
+    GTR+G: locus00808,
+    GTR+G: locus00809,
+    GTR+G: locus00810,
+    GTR+G: locus00811,
+    GTR+G: locus00812,
+    GTR+G: locus00813,
+    GTR+G: locus00814,
+    GTR+G: locus00815,
+    GTR+G: locus00816,
+    GTR+G: locus00817,
+    GTR+G: locus00818,
+    GTR+G: locus00819,
+    GTR+G: locus00820,
+    GTR+G: locus00821,
+    GTR+G: locus00822,
+    GTR+G: locus00823,
+    GTR+G: locus00824,
+    GTR+G: locus00825,
+    GTR+G: locus00826,
+    GTR+G: locus00827,
+    GTR+G: locus00828,
+    GTR+G: locus00829,
+    GTR+G: locus00830,
+    GTR+G: locus00831,
+    GTR+G: locus00832,
+    GTR+G: locus00833,
+    GTR+G: locus00834,
+    GTR+G: locus00835,
+    GTR+G: locus00836,
+    GTR+G: locus00837,
+    GTR+G: locus00838,
+    GTR+G: locus00839,
+    GTR+G: locus00840,
+    GTR+G: locus00841,
+    GTR+G: locus00842,
+    GTR+G: locus00843,
+    GTR+G: locus00844,
+    GTR+G: locus00845,
+    GTR+G: locus00846,
+    GTR+G: locus00847,
+    GTR+G: locus00848,
+    GTR+G: locus00849,
+    GTR+G: locus00850,
+    GTR+G: locus00851,
+    GTR+G: locus00852,
+    GTR+G: locus00853,
+    GTR+G: locus00854,
+    GTR+G: locus00855,
+    GTR+G: locus00856,
+    GTR+G: locus00857,
+    GTR+G: locus00858,
+    GTR+G: locus00859,
+    GTR+G: locus00860,
+    GTR+G: locus00861,
+    GTR+G: locus00862,
+    GTR+G: locus00863,
+    GTR+G: locus00864,
+    GTR+G: locus00865,
+    GTR+G: locus00866,
+    GTR+G: locus00867,
+    GTR+G: locus00868,
+    GTR+G: locus00869,
+    GTR+G: locus00870,
+    GTR+G: locus00871,
+    GTR+G: locus00872,
+    GTR+G: locus00873,
+    GTR+G: locus00874,
+    GTR+G: locus00875,
+    GTR+G: locus00876,
+    GTR+G: locus00877,
+    GTR+G: locus00878,
+    GTR+G: locus00879,
+    GTR+G: locus00880,
+    GTR+G: locus00881,
+    GTR+G: locus00882,
+    GTR+G: locus00883,
+    GTR+G: locus00884,
+    GTR+G: locus00885,
+    GTR+G: locus00886,
+    GTR+G: locus00887,
+    GTR+G: locus00888,
+    GTR+G: locus00889,
+    GTR+G: locus00890,
+    GTR+G: locus00891,
+    GTR+G: locus00892,
+    GTR+G: locus00893,
+    GTR+G: locus00894,
+    GTR+G: locus00895,
+    GTR+G: locus00896,
+    GTR+G: locus00897,
+    GTR+G: locus00898,
+    GTR+G: locus00899,
+    GTR+G: locus00900,
+    GTR+G: locus00901,
+    GTR+G: locus00902,
+    GTR+G: locus00903,
+    GTR+G: locus00904,
+    GTR+G: locus00905,
+    GTR+G: locus00906,
+    GTR+G: locus00907,
+    GTR+G: locus00908,
+    GTR+G: locus00909,
+    GTR+G: locus00910,
+    GTR+G: locus00911,
+    GTR+G: locus00912,
+    GTR+G: locus00913,
+    GTR+G: locus00914,
+    GTR+G: locus00915,
+    GTR+G: locus00916,
+    GTR+G: locus00917,
+    GTR+G: locus00918,
+    GTR+G: locus00919,
+    GTR+G: locus00920,
+    GTR+G: locus00921,
+    GTR+G: locus00922,
+    GTR+G: locus00923,
+    GTR+G: locus00924,
+    GTR+G: locus00925,
+    GTR+G: locus00926,
+    GTR+G: locus00927,
+    GTR+G: locus00928,
+    GTR+G: locus00929,
+    GTR+G: locus00930,
+    GTR+G: locus00931,
+    GTR+G: locus00932,
+    GTR+G: locus00933,
+    GTR+G: locus00934,
+    GTR+G: locus00935,
+    GTR+G: locus00936,
+    GTR+G: locus00937,
+    GTR+G: locus00938,
+    GTR+G: locus00939,
+    GTR+G: locus00940,
+    GTR+G: locus00941,
+    GTR+G: locus00942,
+    GTR+G: locus00943,
+    GTR+G: locus00944,
+    GTR+G: locus00945,
+    GTR+G: locus00946,
+    GTR+G: locus00947,
+    GTR+G: locus00948,
+    GTR+G: locus00949,
+    GTR+G: locus00950,
+    GTR+G: locus00951,
+    GTR+G: locus00952,
+    GTR+G: locus00953,
+    GTR+G: locus00954,
+    GTR+G: locus00955,
+    GTR+G: locus00956,
+    GTR+G: locus00957,
+    GTR+G: locus00958,
+    GTR+G: locus00959,
+    GTR+G: locus00960,
+    GTR+G: locus00961,
+    GTR+G: locus00962,
+    GTR+G: locus00963,
+    GTR+G: locus00964,
+    GTR+G: locus00965,
+    GTR+G: locus00966,
+    GTR+G: locus00967,
+    GTR+G: locus00968,
+    GTR+G: locus00969,
+    GTR+G: locus00970,
+    GTR+G: locus00971,
+    GTR+G: locus00972,
+    GTR+G: locus00973,
+    GTR+G: locus00974,
+    GTR+G: locus00975,
+    GTR+G: locus00976,
+    GTR+G: locus00977,
+    GTR+G: locus00978,
+    GTR+G: locus00979,
+    GTR+G: locus00980,
+    GTR+G: locus00981,
+    GTR+G: locus00982,
+    GTR+G: locus00983,
+    GTR+G: locus00984,
+    GTR+G: locus00985,
+    GTR+G: locus00986,
+    GTR+G: locus00987,
+    GTR+G: locus00988,
+    GTR+G: locus00989,
+    GTR+G: locus00990,
+    GTR+G: locus00991,
+    GTR+G: locus00992,
+    GTR+G: locus00993,
+    GTR+G: locus00994,
+    GTR+G: locus00995,
+    GTR+G: locus00996,
+    GTR+G: locus00997,
+    GTR+G: locus00998,
+    GTR+G: locus00999,
+    GTR+G: locus01000,
+    GTR+G: locus01001,
+    GTR+G: locus01002,
+    GTR+G: locus01003,
+    GTR+G: locus01004,
+    GTR+G: locus01005,
+    GTR+G: locus01006,
+    GTR+G: locus01007,
+    GTR+G: locus01008,
+    GTR+G: locus01009,
+    GTR+G: locus01010,
+    GTR+G: locus01011,
+    GTR+G: locus01012,
+    GTR+G: locus01013,
+    GTR+G: locus01014,
+    GTR+G: locus01015,
+    GTR+G: locus01016,
+    GTR+G: locus01017,
+    GTR+G: locus01018,
+    GTR+G: locus01019,
+    GTR+G: locus01020,
+    GTR+G: locus01021,
+    GTR+G: locus01022,
+    GTR+G: locus01023,
+    GTR+G: locus01024,
+    GTR+G: locus01025,
+    GTR+G: locus01026,
+    GTR+G: locus01027,
+    GTR+G: locus01028,
+    GTR+G: locus01029,
+    GTR+G: locus01030,
+    GTR+G: locus01031,
+    GTR+G: locus01032,
+    GTR+G: locus01033,
+    GTR+G: locus01034,
+    GTR+G: locus01035,
+    GTR+G: locus01036,
+    GTR+G: locus01037,
+    GTR+G: locus01038,
+    GTR+G: locus01039,
+    GTR+G: locus01040,
+    GTR+G: locus01041,
+    GTR+G: locus01042,
+    GTR+G: locus01043,
+    GTR+G: locus01044,
+    GTR+G: locus01045,
+    GTR+G: locus01046,
+    GTR+G: locus01047,
+    GTR+G: locus01048,
+    GTR+G: locus01049,
+    GTR+G: locus01050,
+    GTR+G: locus01051,
+    GTR+G: locus01052,
+    GTR+G: locus01053,
+    GTR+G: locus01054,
+    GTR+G: locus01055,
+    GTR+G: locus01056,
+    GTR+G: locus01057,
+    GTR+G: locus01058,
+    GTR+G: locus01059,
+    GTR+G: locus01060,
+    GTR+G: locus01061,
+    GTR+G: locus01062,
+    GTR+G: locus01063,
+    GTR+G: locus01064,
+    GTR+G: locus01065,
+    GTR+G: locus01066,
+    GTR+G: locus01067,
+    GTR+G: locus01068,
+    GTR+G: locus01069,
+    GTR+G: locus01070,
+    GTR+G: locus01071,
+    GTR+G: locus01072,
+    GTR+G: locus01073,
+    GTR+G: locus01074,
+    GTR+G: locus01075,
+    GTR+G: locus01076,
+    GTR+G: locus01077,
+    GTR+G: locus01078,
+    GTR+G: locus01079,
+    GTR+G: locus01080,
+    GTR+G: locus01081,
+    GTR+G: locus01082,
+    GTR+G: locus01083,
+    GTR+G: locus01084,
+    GTR+G: locus01085,
+    GTR+G: locus01086,
+    GTR+G: locus01087,
+    GTR+G: locus01088,
+    GTR+G: locus01089,
+    GTR+G: locus01090,
+    GTR+G: locus01091,
+    GTR+G: locus01092,
+    GTR+G: locus01093,
+    GTR+G: locus01094,
+    GTR+G: locus01095,
+    GTR+G: locus01096,
+    GTR+G: locus01097,
+    GTR+G: locus01098,
+    GTR+G: locus01099,
+    GTR+G: locus01100,
+    GTR+G: locus01101,
+    GTR+G: locus01102,
+    GTR+G: locus01103,
+    GTR+G: locus01104,
+    GTR+G: locus01105,
+    GTR+G: locus01106,
+    GTR+G: locus01107,
+    GTR+G: locus01108,
+    GTR+G: locus01109,
+    GTR+G: locus01110,
+    GTR+G: locus01111,
+    GTR+G: locus01112,
+    GTR+G: locus01113,
+    GTR+G: locus01114,
+    GTR+G: locus01115,
+    GTR+G: locus01116,
+    GTR+G: locus01117,
+    GTR+G: locus01118,
+    GTR+G: locus01119,
+    GTR+G: locus01120,
+    GTR+G: locus01121,
+    GTR+G: locus01122,
+    GTR+G: locus01123,
+    GTR+G: locus01124,
+    GTR+G: locus01125,
+    GTR+G: locus01126,
+    GTR+G: locus01127,
+    GTR+G: locus01128,
+    GTR+G: locus01129,
+    GTR+G: locus01130,
+    GTR+G: locus01131,
+    GTR+G: locus01132,
+    GTR+G: locus01133,
+    GTR+G: locus01134,
+    GTR+G: locus01135,
+    GTR+G: locus01136,
+    GTR+G: locus01137,
+    GTR+G: locus01138,
+    GTR+G: locus01139,
+    GTR+G: locus01140,
+    GTR+G: locus01141;
+end;

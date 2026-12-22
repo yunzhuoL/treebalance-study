@@ -1,0 +1,23 @@
+Explanation of edits from characoid_genus_to_family-base.tsv to characoid_genus_to_family.tsv
+
+1. Added 12 genera that ncbi_lookup_characoid.py could not resolve. The genus column keeps the label as spelled in 75-RAxML.tre; ncbi_column holds the accepted name.
+    8 are misspelled in the tree (hemiodos, hipostomus, hydrolicus, lonchogeys, macrobsobrycon, markianna, ortosphinus, raphiodon). The correct spelling was queried with ncbi_fix_characoid.py.
+    4 were not found in NCBI under the tree's spelling (aphyodite, cheirodontopsis, etrectopterus, pselogrammus) and were looked up by hand.
+    genus            ncbi_name        family
+    aphyodite        Aphyodite        Characidae
+    cheirodontopsis  Cheirodontops    Characidae
+    etrectopterus    Ectrepopterus    Acestrorhamphidae
+    hemiodos         Hemiodus         Hemiodontidae
+    hipostomus       Hypostomus       Loricariidae
+    hydrolicus       Hydrolycus       Cynodontidae
+    lonchogeys       Lonchogenys      Acestrorhynchidae
+    macrobsobrycon   Macropsobrycon   Characidae
+    markianna        Markiana         Stevardiidae
+    ortosphinus      Orthospinus      Acestrorhamphidae
+    pselogrammus     Psellogrammus    Acestrorhamphidae
+    raphiodon        Rhaphiodon       Cynodontidae
+
+2. Changed the family of 3 genera by hand. cynodon and rhaphiodon are also used for plant genra, they were queried again in ncbi_fix_characoid.py, restricted to Characiformes.
+    cynodon      Poaceae (Poales)  ->  Cynodontidae
+    rhaphiodon   Characidae        ->  Cynodontidae
+    rhamdia      Pimelodidae       ->  Heptapteridae

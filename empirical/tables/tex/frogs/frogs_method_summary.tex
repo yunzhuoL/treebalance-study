@@ -1,0 +1,19 @@
+% Requires \usepackage{booktabs} in preamble
+\begin{table}[htbp]
+\centering
+\caption[Support comparison for empirical datasets]{ \textbf{Support comparison for empirical datasets.} Proportions of high-support bipartitions in trees estimated by each method. Proportion of bipartitions unique to a single tree (including reference). Proportion of bipartitions found by the reference, at least one summary method, and at least one CASTER method. Normalized is by $n - 3 = 97$ internal bipartitions for $n = 100$ taxa. Raw bipartition count in parentheses.}
+\label{tab:method_summary}
+\begin{tabular}{l l l l l l l}
+\toprule
+Method & aBayes ($\ge0.9$) & local PP ($\ge0.9$) & CASTER-site ($\ge90$) & CASTER-pair ($\ge90$) & Unique Bipartitions & All Classes \\
+\midrule
+Reference & 0.948 (92) & 0.856 (83) & 0.711 (69) & 0.722 (70) & 0.052 (5) & 0.784 (76) \\
+TREE-QMC & 0.928 (90) & 0.845 (82) & 0.722 (70) & 0.711 (69) & 0.000 (0) & 0.773 (75) \\
+wTREE-QMC & 0.948 (92) & 0.845 (82) & 0.732 (71) & 0.711 (69) & 0.000 (0) & 0.784 (76) \\
+ASTRAL-IV & 0.918 (89) & 0.845 (82) & 0.722 (70) & 0.722 (70) & 0.021 (2) & 0.773 (75) \\
+wASTRAL & 0.948 (92) & 0.825 (80) & 0.711 (69) & 0.701 (68) & 0.010 (1) & 0.773 (75) \\
+CASTER-site & 0.856 (83) & 0.784 (76) & 0.711 (69) & 0.773 (75) & 0.113 (11) & 0.784 (76) \\
+CASTER-pair & 0.804 (78) & 0.763 (74) & 0.732 (71) & 0.784 (76) & 0.216 (21) & 0.701 (68) \\
+\bottomrule
+\end{tabular}
+\end{table}

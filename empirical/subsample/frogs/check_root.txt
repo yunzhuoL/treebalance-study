@@ -1,0 +1,2 @@
+The authors rooted the tree at Latimeria chalumnae as shown in Figure S5, which corresponds to taxon name: Latimeria_chalumnae_Latimeriidae in the tree.
+I manually checked the subsampled tree has also been rooted at this branch.

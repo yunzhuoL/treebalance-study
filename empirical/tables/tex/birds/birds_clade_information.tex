@@ -1,0 +1,180 @@
+% Requires \usepackage{longtable} and \usepackage{booktabs} in preamble
+\begin{longtable}{r l l l l l l}
+\caption[XXXX branch support]{\textbf{XXXX branch support.}
+Branch support values across species tree estimation methods, excluding clades that appear
+in all 7 trees with unanimous support (PP $\ge$ 0.9, CASTER-site $\ge$ 90, CASTER-pair $\ge$ 90).
+PP is the local posterior probability computed with with ASTRAL-III given binary gene trees (range: 0 to 1).
+$q1$ is the quartet support corresponding to the branch resolution in the species tree, and $q2$ and $q3$ are the alternative resolutions (range: 0 to 1).EN is the effective number of gene trees.
+CASTER-pair and CASTER-site are the branch support given by these respective methods (range: 0 to 100).
+aBayes support was computed with IQ-TREE-2 but failed.}
+\label{tab:clade_support} \\
+\toprule
+Clade & Method & PP & Quartets ($q_1/q_2/q_3$) & EN & CASTER-site & CASTER-pair \\
+\midrule
+\endfirsthead
+
+\multicolumn{7}{c}{{\tablename\ \thetable{} -- continued from previous page}} \\
+\toprule
+Clade & Method & PP & Quartets ($q_1/q_2/q_3$) & EN & CASTER-site & CASTER-pair \\
+\midrule
+\endhead
+
+\midrule
+\multicolumn{7}{r}{{Continued on next page}} \\
+\endfoot
+
+\bottomrule
+\endlastfoot
+
+6 & Reference & 0.00 & 0.33/0.35/0.32 & 61702 & 9 & 0 \\
+ & TREE-QMC & 1.00 & 0.35/0.34/0.31 & 61919 & 100 & 96 \\
+\addlinespace[6pt]
+7 & Reference & 1.00 & 0.37/0.30/0.34 & 52789 & 0 & 0 \\
+ & TREE-QMC & 1.00 & 0.37/0.30/0.34 & 52789 & 0 & 0 \\
+ & wTREE-QMC & 1.00 & 0.37/0.30/0.34 & 52789 & 0 & 0 \\
+ & ASTRAL-IV & 1.00 & 0.37/0.30/0.34 & 52789 & 0 & 0 \\
+ & wASTRAL & 1.00 & 0.37/0.30/0.34 & 52789 & 0 & 0 \\
+\addlinespace[6pt]
+9 & Reference & 0.00 & 0.34/0.31/0.35 & 62228 & 100 & 100 \\
+ & wTREE-QMC & 1.00 & 0.35/0.34/0.31 & 62442 & 100 & 100 \\
+ & ASTRAL-IV & 1.00 & 0.35/0.34/0.31 & 62442 & 100 & 100 \\
+ & wASTRAL & 1.00 & 0.35/0.31/0.34 & 62442 & 100 & 100 \\
+ & CASTER-site & 1.00 & 0.37/0.32/0.32 & 62619 & 100 & 100 \\
+ & CASTER-pair & 1.00 & 0.37/0.32/0.32 & 62619 & 100 & 100 \\
+\addlinespace[6pt]
+12 & Reference & 1.00 & 0.39/0.31/0.30 & 60295 & 100 & 100 \\
+ & TREE-QMC & 1.00 & 0.38/0.31/0.32 & 60135 & 100 & 100 \\
+ & wTREE-QMC & 1.00 & 0.39/0.31/0.30 & 60295 & 100 & 100 \\
+ & ASTRAL-IV & 1.00 & 0.39/0.31/0.30 & 60295 & 100 & 100 \\
+ & wASTRAL & 1.00 & 0.39/0.31/0.30 & 60295 & 100 & 100 \\
+\addlinespace[6pt]
+13 & Reference & 1.00 & 0.35/0.32/0.33 & 62483 & 99 & 100 \\
+ & TREE-QMC & 1.00 & 0.35/0.33/0.32 & 62632 & 100 & 100 \\
+ & wTREE-QMC & 1.00 & 0.35/0.33/0.32 & 62483 & 99 & 100 \\
+ & ASTRAL-IV & 1.00 & 0.34/0.32/0.34 & 62475 & 12 & 64 \\
+ & wASTRAL & 1.00 & 0.34/0.32/0.34 & 62475 & 12 & 64 \\
+\addlinespace[6pt]
+15 & Reference & 1.00 & 0.35/0.33/0.33 & 53981 & 92 & 35 \\
+ & TREE-QMC & 1.00 & 0.35/0.33/0.33 & 53981 & 92 & 35 \\
+ & wTREE-QMC & 1.00 & 0.35/0.33/0.33 & 53981 & 92 & 35 \\
+ & ASTRAL-IV & 1.00 & 0.35/0.33/0.33 & 53981 & 92 & 35 \\
+ & wASTRAL & 1.00 & 0.35/0.33/0.33 & 53981 & 92 & 35 \\
+\addlinespace[6pt]
+16 & Reference & 1.00 & 0.35/0.33/0.32 & 60462 & 100 & 100 \\
+ & TREE-QMC & 1.00 & 0.35/0.33/0.32 & 60462 & 100 & 100 \\
+ & wTREE-QMC & 1.00 & 0.35/0.33/0.32 & 60462 & 100 & 100 \\
+ & ASTRAL-IV & 0.93 & 0.34/0.33/0.33 & 60454 & 0 & 0 \\
+ & wASTRAL & 0.98 & 0.34/0.33/0.33 & 60458 & 54 & 5 \\
+\addlinespace[6pt]
+17 & Reference & 0.00 & 0.33/0.33/0.34 & 62642 & 0 & 0 \\
+ & TREE-QMC & 0.34 & 0.33/0.33/0.34 & 61450 & 100 & 100 \\
+ & wTREE-QMC & 0.00 & 0.33/0.34/0.33 & 62640 & 0 & 0 \\
+\addlinespace[6pt]
+18 & Reference & 1.00 & 0.34/0.33/0.32 & 59924 & 5 & 11 \\
+ & TREE-QMC & 1.00 & 0.34/0.33/0.32 & 59924 & 5 & 11 \\
+ & wTREE-QMC & 1.00 & 0.34/0.33/0.32 & 59924 & 5 & 11 \\
+ & ASTRAL-IV & 1.00 & 0.34/0.33/0.32 & 59924 & 5 & 11 \\
+ & wASTRAL & 1.00 & 0.34/0.33/0.32 & 59924 & 5 & 11 \\
+ & CASTER-pair & 1.00 & 0.35/0.33/0.32 & 61918 & 13 & 53 \\
+\addlinespace[6pt]
+20 & Reference & 0.03 & 0.33/0.34/0.33 & 61422 & 100 & 100 \\
+ & CASTER-site & 0.01 & 0.34/0.32/0.34 & 56043 & 100 & 98 \\
+ & CASTER-pair & 0.01 & 0.34/0.34/0.32 & 56043 & 100 & 98 \\
+\addlinespace[6pt]
+29 & Reference & 1.00 & 0.40/0.29/0.31 & 61210 & 100 & 100 \\
+ & TREE-QMC & 1.00 & 0.40/0.29/0.31 & 61210 & 100 & 100 \\
+ & wTREE-QMC & 1.00 & 0.40/0.29/0.31 & 61210 & 100 & 100 \\
+ & ASTRAL-IV & 1.00 & 0.40/0.32/0.28 & 61186 & 67 & 100 \\
+ & wASTRAL & 1.00 & 0.40/0.29/0.31 & 61210 & 100 & 100 \\
+\addlinespace[6pt]
+30 & Reference & 0.00 & 0.35/0.30/0.35 & 62475 & 0 & 0 \\
+ & TREE-QMC & 0.00 & 0.35/0.30/0.35 & 62475 & 0 & 0 \\
+ & wTREE-QMC & 1.00 & 0.35/0.33/0.31 & 58322 & 0 & 0 \\
+ & wASTRAL & 0.00 & 0.35/0.30/0.35 & 62475 & 0 & 0 \\
+\addlinespace[6pt]
+36 & Reference & 1.00 & 0.35/0.34/0.31 & 61753 & 0 & 0 \\
+ & TREE-QMC & 1.00 & 0.35/0.34/0.31 & 61753 & 0 & 0 \\
+ & ASTRAL-IV & 1.00 & 0.36/0.32/0.32 & 58308 & 0 & 0 \\
+ & wASTRAL & 1.00 & 0.35/0.31/0.34 & 58285 & 0 & 0 \\
+\addlinespace[6pt]
+42 & Reference & 0.00 & 0.33/0.33/0.34 & 57816 & 0 & 0 \\
+ & TREE-QMC & 0.00 & 0.33/0.33/0.34 & 57816 & 0 & 0 \\
+\addlinespace[6pt]
+59 & Reference & 0.00 & 0.33/0.35/0.32 & 58907 & 0 & 0 \\
+\addlinespace[6pt]
+68 & Reference & 1.00 & 0.41/0.35/0.25 & 56380 & 100 & 100 \\
+ & TREE-QMC & 1.00 & 0.41/0.35/0.25 & 56380 & 100 & 100 \\
+ & ASTRAL-IV & 1.00 & 0.41/0.35/0.25 & 56380 & 100 & 100 \\
+ & wASTRAL & 1.00 & 0.41/0.25/0.35 & 56380 & 100 & 100 \\
+ & CASTER-site & 1.00 & 0.41/0.35/0.25 & 56380 & 100 & 100 \\
+ & CASTER-pair & 1.00 & 0.41/0.35/0.25 & 56380 & 100 & 100 \\
+\addlinespace[6pt]
+97 & TREE-QMC & 1.00 & 0.35/0.34/0.31 & 62228 & 0 & 0 \\
+\addlinespace[6pt]
+98 & TREE-QMC & 0.00 & 0.33/0.34/0.33 & 61422 & 0 & 0 \\
+\addlinespace[6pt]
+99 & TREE-QMC & 1.00 & 0.35/0.32/0.33 & 58907 & 100 & 100 \\
+ & wTREE-QMC & 1.00 & 0.35/0.32/0.33 & 58907 & 100 & 100 \\
+ & ASTRAL-IV & 1.00 & 0.35/0.33/0.32 & 58907 & 100 & 100 \\
+ & wASTRAL & 1.00 & 0.35/0.32/0.33 & 58907 & 100 & 100 \\
+ & CASTER-site & 1.00 & 0.35/0.32/0.33 & 58907 & 100 & 100 \\
+ & CASTER-pair & 1.00 & 0.35/0.32/0.33 & 58907 & 100 & 100 \\
+\addlinespace[6pt]
+100 & wTREE-QMC & 1.00 & 0.35/0.33/0.32 & 61702 & 91 & 100 \\
+ & ASTRAL-IV & 1.00 & 0.35/0.32/0.33 & 61702 & 91 & 100 \\
+ & wASTRAL & 1.00 & 0.35/0.33/0.32 & 61702 & 91 & 100 \\
+ & CASTER-site & 1.00 & 0.35/0.32/0.33 & 61702 & 91 & 100 \\
+ & CASTER-pair & 1.00 & 0.35/0.32/0.33 & 61702 & 91 & 100 \\
+\addlinespace[6pt]
+101 & wTREE-QMC & 0.97 & 0.34/0.33/0.33 & 61422 & 0 & 0 \\
+ & wASTRAL & 0.01 & 0.34/0.32/0.34 & 61431 & 0 & 0 \\
+\addlinespace[6pt]
+102 & wTREE-QMC & 0.00 & 0.34/0.32/0.35 & 58263 & 100 & 100 \\
+\addlinespace[6pt]
+103 & wTREE-QMC & 0.00 & 0.34/0.35/0.31 & 61700 & 100 & 100 \\
+ & CASTER-site & 1.00 & 0.36/0.30/0.34 & 61840 & 100 & 100 \\
+ & CASTER-pair & 1.00 & 0.36/0.34/0.30 & 61840 & 100 & 100 \\
+\addlinespace[6pt]
+104 & wTREE-QMC & 0.00 & 0.35/0.41/0.25 & 56380 & 0 & 0 \\
+\addlinespace[6pt]
+105 & ASTRAL-IV & 0.74 & 0.34/0.33/0.33 & 61441 & 0 & 0 \\
+ & wASTRAL & 0.99 & 0.34/0.33/0.33 & 62640 & 100 & 100 \\
+\addlinespace[6pt]
+106 & ASTRAL-IV & 0.99 & 0.34/0.32/0.34 & 61431 & 100 & 100 \\
+\addlinespace[6pt]
+107 & ASTRAL-IV & 1.00 & 0.35/0.30/0.35 & 62475 & 100 & 100 \\
+\addlinespace[6pt]
+108 & ASTRAL-IV & 1.00 & 0.34/0.33/0.33 & 57816 & 100 & 100 \\
+ & wASTRAL & 1.00 & 0.34/0.33/0.33 & 57816 & 100 & 100 \\
+\addlinespace[6pt]
+109 & CASTER-site & 0.00 & 0.30/0.37/0.34 & 52789 & 100 & 100 \\
+ & CASTER-pair & 0.00 & 0.30/0.37/0.34 & 52789 & 100 & 100 \\
+\addlinespace[6pt]
+110 & CASTER-site & 1.00 & 0.35/0.32/0.33 & 62036 & 100 & 100 \\
+ & CASTER-pair & 1.00 & 0.34/0.33/0.33 & 62650 & 100 & 100 \\
+\addlinespace[6pt]
+111 & CASTER-site & 0.00 & 0.32/0.34/0.33 & 56627 & 100 & 86 \\
+ & CASTER-pair & 0.00 & 0.32/0.34/0.33 & 56627 & 100 & 86 \\
+\addlinespace[6pt]
+112 & CASTER-site & 0.00 & 0.32/0.34/0.34 & 61754 & 92 & 94 \\
+\addlinespace[6pt]
+113 & CASTER-site & 0.60 & 0.34/0.33/0.33 & 62193 & 96 & 0 \\
+\addlinespace[6pt]
+114 & CASTER-site & 1.00 & 0.39/0.31/0.30 & 58794 & 100 & 100 \\
+ & CASTER-pair & 1.00 & 0.39/0.31/0.30 & 58784 & 100 & 100 \\
+\addlinespace[6pt]
+115 & CASTER-site & 0.34 & 0.33/0.34/0.33 & 60372 & 99 & 100 \\
+ & CASTER-pair & 0.95 & 0.34/0.33/0.33 & 60232 & 100 & 100 \\
+\addlinespace[6pt]
+116 & CASTER-site & 1.00 & 0.40/0.30/0.30 & 61252 & 100 & 100 \\
+ & CASTER-pair & 0.00 & 0.34/0.36/0.30 & 62391 & 100 & 100 \\
+\addlinespace[6pt]
+117 & CASTER-site & 0.00 & 0.32/0.40/0.28 & 61109 & 100 & 0 \\
+\addlinespace[6pt]
+118 & CASTER-site & 0.00 & 0.32/0.32/0.36 & 58220 & 100 & 100 \\
+ & CASTER-pair & 0.00 & 0.32/0.29/0.40 & 57327 & 100 & 68 \\
+\addlinespace[6pt]
+119 & CASTER-pair & 0.15 & 0.33/0.33/0.33 & 62296 & 43 & 100 \\
+\addlinespace[6pt]
+120 & CASTER-pair & 1.00 & 0.40/0.28/0.32 & 61109 & 0 & 100 \\
+\end{longtable}

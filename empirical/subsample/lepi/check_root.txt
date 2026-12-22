@@ -1,0 +1,2 @@
+The tree was originally rooted at 9 Trichoptera species.
+I manually checked that the subsampled tree retained 4 of the 9 outgroup species and is correctly rooted at them.

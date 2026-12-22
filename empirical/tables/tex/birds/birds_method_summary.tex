@@ -1,0 +1,19 @@
+% Requires \usepackage{booktabs} in preamble
+\begin{table}[htbp]
+\centering
+\caption[Support comparison for empirical datasets]{ \textbf{Support comparison for empirical datasets.} Proportions of high-support bipartitions in trees estimated by each method. Proportion of bipartitions unique to a single tree (including reference). Proportion of bipartitions found by the reference, at least one summary method, and at least one CASTER method. Normalized is by $n - 3 = 97$ internal bipartitions for $n = 100$ taxa. Raw bipartition count in parentheses.}
+\label{tab:method_summary}
+\begin{tabular}{l l l l l l}
+\toprule
+Method & local PP ($\ge0.9$) & CASTER-site ($\ge90$) & CASTER-pair ($\ge90$) & Unique Bipartitions & All Classes \\
+\midrule
+Reference & 0.928 (90) & 0.918 (89) & 0.907 (88) & 0.010 (1) & 0.866 (84) \\
+TREE-QMC & 0.959 (93) & 0.928 (90) & 0.918 (89) & 0.021 (2) & 0.856 (83) \\
+wTREE-QMC & 0.959 (93) & 0.938 (91) & 0.928 (90) & 0.021 (2) & 0.856 (83) \\
+ASTRAL-IV & 0.990 (96) & 0.928 (90) & 0.928 (90) & 0.021 (2) & 0.866 (84) \\
+wASTRAL & 0.979 (95) & 0.928 (90) & 0.918 (89) & 0.000 (0) & 0.866 (84) \\
+CASTER-site & 0.918 (89) & 1.000 (97) & 0.969 (94) & 0.031 (3) & 0.856 (83) \\
+CASTER-pair & 0.938 (91) & 0.969 (94) & 0.969 (94) & 0.021 (2) & 0.866 (84) \\
+\bottomrule
+\end{tabular}
+\end{table}
